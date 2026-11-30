@@ -1,0 +1,81 @@
+{
+ "content": {
+  "score": 89,
+  "reasons": [
+   "not mobile-responsive (no viewport meta)",
+   "copyright says 2011",
+   "<font> tags",
+   "<center> tags",
+   "document.write",
+   "default system fonts",
+   "no social links",
+   "pre-flexbox layout"
+  ],
+  "url": "https://www.hecksauto.com/",
+  "title": "Heck's Spray Craft Paint Shop",
+  "name": "Heck's Auto",
+  "tagline": "Got a wreck? Call Heck!",
+  "about": "Heck's Spray Craft has been providing top-notch collision repair and automotive painting to South Jersey for over 100 years. Family owned and run by Joseph M. Heck III, the shop at 838 N. New Rd. in Pleasantville is second-to-none when it comes to getting your car back on the road looking like new.",
+  "services": [
+   {
+    "name": "Collision Repair",
+    "desc": ""
+   },
+   {
+    "name": "Auto Painting & Refinishing",
+    "desc": ""
+   },
+   {
+    "name": "Dent & Scratch Repair",
+    "desc": ""
+   },
+   {
+    "name": "Frame Straightening",
+    "desc": ""
+   },
+   {
+    "name": "Insurance Claims Assistance",
+    "desc": ""
+   },
+   {
+    "name": "Free Estimates",
+    "desc": ""
+   }
+  ],
+  "phone": "(609) 646-1149",
+  "email": "",
+  "address": "838 N. New Rd, Pleasantville, NJ 08232",
+  "city": "Pleasantville",
+  "state": "NJ",
+  "hours": {
+   "monday": "8:00 AM-5:00 PM",
+   "tuesday": "8:00 AM-5:00 PM",
+   "wednesday": "8:00 AM-5:00 PM",
+   "thursday": "8:00 AM-5:00 PM",
+   "friday": "8:00 AM-5:00 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [
+   "https://www.hecksauto.com/menu_assets/images/bg.jpg"
+  ],
+  "social": {},
+  "category": "Auto body shop",
+  "meta_description": "Got a wreck? Call Heck! Providing top-notch service to South Jersey for over 100 years."
+ },
+ "score": 89.0,
+ "reasons": [
+  "not mobile-responsive (no viewport meta)",
+  "copyright says 2011",
+  "<font> tags",
+  "<center> tags",
+  "document.write",
+  "default system fonts",
+  "no social links",
+  "pre-flexbox layout"
+ ],
+ "family": "bold",
+ "photos": [
+  "https://www.hecksauto.com/menu_assets/images/bg.jpg"
+ ]
+}
