@@ -11,7 +11,8 @@
   "date": "",
   "platform": "",
   "handle": "",
-  "status": "ready"
+  "status": "ready",
+  "notes": "2026-12-01: not sent, built-in browser logged out of IG and FB"
  },
  {
   "slug": "alberts-upholstery",
@@ -26,7 +27,7 @@
   "platform": "",
   "handle": "",
   "status": "ready",
-  "notes": "site is down (connection error)"
+  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB"
  },
  {
   "slug": "atlantic-air",
@@ -38,10 +39,10 @@
   "score": 62,
   "preview_url": "https://derekhybrid.github.io/straga-previews/previews/atlantic-air/",
   "date": "",
-  "platform": "",
-  "handle": "",
+  "platform": "facebook",
+  "handle": "https://www.facebook.com/AtlanticAir/",
   "status": "ready",
-  "notes": "no responsive CSS; copyright says 2017; GoDaddy Website Builder; <font> tags; pre-flexbox layout; tiny headings"
+  "notes": "no responsive CSS; copyright says 2017; GoDaddy Website Builder; <font> tags; pre-flexbox layout; tiny headings | 2026-12-01: not sent, built-in browser logged out of IG and FB"
  },
  {
   "slug": "certified-auto-repair",
@@ -56,7 +57,7 @@
   "platform": "",
   "handle": "",
   "status": "ready",
-  "notes": "site is down (connection error)"
+  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB"
  },
  {
   "slug": "costa-marine-canvas-and-enclosures",
@@ -71,7 +72,7 @@
   "platform": "",
   "handle": "",
   "status": "ready",
-  "notes": "site is down (connection error)"
+  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB"
  },
  {
   "slug": "first-rate-truck-and-auto-repair",
@@ -86,7 +87,7 @@
   "platform": "",
   "handle": "",
   "status": "ready",
-  "notes": "site shows a blank page (builder script never renders); viewport locked to 1024px"
+  "notes": "site shows a blank page (builder script never renders); viewport locked to 1024px | 2026-12-01: not sent, built-in browser logged out of IG and FB"
  },
  {
   "slug": "montys-tire-auto-center",
@@ -101,7 +102,7 @@
   "platform": "",
   "handle": "",
   "status": "ready",
-  "notes": "domain now redirects to a parked ad page"
+  "notes": "domain now redirects to a parked ad page | 2026-12-01: not sent, built-in browser logged out of IG and FB"
  },
  {
   "slug": "real-speed-automotive",
@@ -116,7 +117,7 @@
   "platform": "",
   "handle": "",
   "status": "ready",
-  "notes": "site is down (connection error)"
+  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB"
  },
  {
   "slug": "ship-shape-upholstery-and-canvas",
@@ -131,7 +132,7 @@
   "platform": "",
   "handle": "",
   "status": "ready",
-  "notes": "Yola free-site builder; document.write; almost no content (56 words); jQuery 1.x; pre-flexbox layout; no hero photo"
+  "notes": "Yola free-site builder; document.write; almost no content (56 words); jQuery 1.x; pre-flexbox layout; no hero photo | 2026-12-01: not sent, built-in browser logged out of IG and FB"
  },
  {
   "slug": "south-jersey-welding-supply",
@@ -146,7 +147,7 @@
   "platform": "",
   "handle": "",
   "status": "ready",
-  "notes": "site is down (connection error)"
+  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB"
  },
  {
   "slug": "tom-phillips-appliance-tv",
@@ -161,7 +162,7 @@
   "platform": "",
   "handle": "",
   "status": "ready",
-  "notes": "site is down (connection error)"
+  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB"
  },
  {
   "slug": "twin-roofing-siding",
@@ -176,7 +177,7 @@
   "platform": "",
   "handle": "",
   "status": "ready",
-  "notes": "site is down (connection error)"
+  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB"
  },
  {
   "slug": "w-w-manufacturing-co",
@@ -191,6 +192,6 @@
   "platform": "",
   "handle": "",
   "status": "ready",
-  "notes": "site is down (connection error)"
+  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB"
  }
 ]
