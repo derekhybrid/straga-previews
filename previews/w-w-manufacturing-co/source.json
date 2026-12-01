@@ -1,0 +1,62 @@
+{
+ "content": {
+  "score": 100,
+  "reasons": [
+   "site is down (connection error)"
+  ],
+  "name": "W. W. Manufacturing Co.",
+  "category": "Steel fabricator",
+  "city": "Bridgeton",
+  "state": "NJ",
+  "phone": "(856) 451-5700",
+  "address": "60 Rosenhayn Ave, Bridgeton, NJ 08302",
+  "url": "http://www.wwmfg.com/",
+  "tagline": "Steel fabrication in Bridgeton",
+  "about": "W. W. Manufacturing Co., Inc. is a steel fabricator on Rosenhayn Avenue in Bridgeton, NJ. The shop handles metal fabrication work for customers in Cumberland County and South Jersey, Monday through Friday.",
+  "services": [
+   {
+    "name": "Steel Fabrication",
+    "desc": "Custom fabrication of steel parts and assemblies."
+   },
+   {
+    "name": "Welding",
+    "desc": "Welding of steel and metal components."
+   },
+   {
+    "name": "Cutting & Forming",
+    "desc": "Cutting, bending and shaping metal."
+   },
+   {
+    "name": "Custom Work",
+    "desc": "One-off and production runs."
+   },
+   {
+    "name": "Repairs",
+    "desc": "Repair of metal parts and equipment."
+   },
+   {
+    "name": "Quotes",
+    "desc": "Call with drawings or a description of the job."
+   }
+  ],
+  "hours": {
+   "monday": "8 AM-5 PM",
+   "tuesday": "8 AM-5 PM",
+   "wednesday": "8 AM-5 PM",
+   "thursday": "8 AM-5 PM",
+   "friday": "8 AM-5 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "site is down (connection error)"
+ ],
+ "family": "bold",
+ "photos": []
+}

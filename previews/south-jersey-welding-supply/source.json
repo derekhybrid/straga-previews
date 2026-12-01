@@ -1,0 +1,62 @@
+{
+ "content": {
+  "score": 100,
+  "reasons": [
+   "site is down (connection error)"
+  ],
+  "name": "South Jersey Welding Supply",
+  "category": "Welding supply store",
+  "city": "Vineland",
+  "state": "NJ",
+  "phone": "(856) 691-9659",
+  "address": "94 W Forest Grove Rd, Vineland, NJ 08360",
+  "url": "http://www.sjwelding.com/",
+  "tagline": "Welding supplies and gases in Vineland",
+  "about": "South Jersey Welding Supply is a welding supply store on West Forest Grove Road in Vineland, NJ. The store serves welders, fabricators and shops in the area, Monday through Saturday morning.",
+  "services": [
+   {
+    "name": "Welding Equipment",
+    "desc": "Welders, torches and accessories."
+   },
+   {
+    "name": "Welding Gases",
+    "desc": "Cylinder gases for welding and cutting."
+   },
+   {
+    "name": "Consumables",
+    "desc": "Wire, rod, tips and abrasives."
+   },
+   {
+    "name": "Safety Gear",
+    "desc": "Helmets, gloves and protective equipment."
+   },
+   {
+    "name": "Cylinder Exchange",
+    "desc": "Refills and exchanges."
+   },
+   {
+    "name": "Help & Advice",
+    "desc": "Counter staff who know the gear."
+   }
+  ],
+  "hours": {
+   "monday": "8 AM-5 PM",
+   "tuesday": "8 AM-5 PM",
+   "wednesday": "8 AM-5 PM",
+   "thursday": "8 AM-5 PM",
+   "friday": "8 AM-5 PM",
+   "saturday": "8 AM-12 PM",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "site is down (connection error)"
+ ],
+ "family": "bold",
+ "photos": []
+}

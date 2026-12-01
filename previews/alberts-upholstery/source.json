@@ -1,0 +1,62 @@
+{
+ "content": {
+  "score": 100,
+  "reasons": [
+   "site is down (connection error)"
+  ],
+  "name": "Alberts Upholstery",
+  "category": "Upholstery and awnings",
+  "city": "Linwood",
+  "state": "NJ",
+  "phone": "(609) 653-1999",
+  "address": "512 W Patcong Ave, Linwood, NJ 08221",
+  "url": "http://www.alberts-awning.com/",
+  "tagline": "Upholstery, awnings and tents in Linwood",
+  "about": "Alberts Upholstery is a long-standing upholstery and awning shop on West Patcong Avenue in Linwood, NJ. The shop handles upholstery work along with awnings and tent rentals for the Atlantic County area, Monday through Friday.",
+  "services": [
+   {
+    "name": "Upholstery",
+    "desc": "Re-covering and repair of furniture and seating."
+   },
+   {
+    "name": "Awnings",
+    "desc": "Awnings for homes and storefronts."
+   },
+   {
+    "name": "Tent Rentals",
+    "desc": "Tents for parties and events."
+   },
+   {
+    "name": "Marine Canvas",
+    "desc": "Covers and canvas for boats."
+   },
+   {
+    "name": "Repairs",
+    "desc": "Repairs to existing upholstery and canvas."
+   },
+   {
+    "name": "Estimates",
+    "desc": "Call for a quote on your project."
+   }
+  ],
+  "hours": {
+   "monday": "8 AM-5 PM",
+   "tuesday": "8 AM-5 PM",
+   "wednesday": "8 AM-5 PM",
+   "thursday": "8 AM-5 PM",
+   "friday": "8 AM-5 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "site is down (connection error)"
+ ],
+ "family": "sharp",
+ "photos": []
+}

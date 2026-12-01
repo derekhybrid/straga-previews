@@ -1,0 +1,62 @@
+{
+ "content": {
+  "score": 100,
+  "reasons": [
+   "site is down (connection error)"
+  ],
+  "name": "Real Speed Automotive",
+  "category": "Auto repair shop",
+  "city": "Vineland",
+  "state": "NJ",
+  "phone": "(856) 462-1884",
+  "address": "4934 Landis Ave, Vineland, NJ 08360",
+  "url": "http://www.realspeedautorepair.com/",
+  "tagline": "Auto repair on Landis Avenue in Vineland",
+  "about": "Real Speed Automotive is an auto repair shop on Landis Avenue in Vineland, NJ. The shop works on everyday repairs and maintenance for cars and light trucks, Monday through Friday. Call to schedule a visit.",
+  "services": [
+   {
+    "name": "General Auto Repair",
+    "desc": "Repairs for cars, SUVs and light trucks."
+   },
+   {
+    "name": "Brake Service",
+    "desc": "Pads, rotors and complete brake jobs."
+   },
+   {
+    "name": "Oil Changes",
+    "desc": "Oil and filter changes and routine maintenance."
+   },
+   {
+    "name": "Engine Diagnostics",
+    "desc": "Check-engine light and drivability diagnosis."
+   },
+   {
+    "name": "Suspension & Alignment",
+    "desc": "Shocks, struts and steering components."
+   },
+   {
+    "name": "Electrical",
+    "desc": "Batteries, alternators, starters and wiring."
+   }
+  ],
+  "hours": {
+   "monday": "8 AM-5 PM",
+   "tuesday": "8 AM-5 PM",
+   "wednesday": "8 AM-5 PM",
+   "thursday": "8 AM-5 PM",
+   "friday": "8 AM-5 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "site is down (connection error)"
+ ],
+ "family": "bold",
+ "photos": []
+}

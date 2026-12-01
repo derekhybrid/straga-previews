@@ -1,0 +1,62 @@
+{
+ "content": {
+  "score": 100,
+  "reasons": [
+   "site is down (connection error)"
+  ],
+  "name": "Tom Phillips Appliance & TV",
+  "category": "Appliance store",
+  "city": "Toms River",
+  "state": "NJ",
+  "phone": "(732) 349-2121",
+  "address": "1341 US-9, Toms River, NJ 08755",
+  "url": "http://www.tomphillipsappliance.com/",
+  "tagline": "Appliances and TVs on Route 9 in Toms River",
+  "about": "Tom Phillips Appliance & TV is an independent appliance and TV store on Route 9 in Toms River, NJ. The store is open six days a week. Stop in or call to check on what's in stock.",
+  "services": [
+   {
+    "name": "Kitchen Appliances",
+    "desc": "Refrigerators, ranges, dishwashers and microwaves."
+   },
+   {
+    "name": "Laundry",
+    "desc": "Washers and dryers."
+   },
+   {
+    "name": "TVs",
+    "desc": "Televisions and home entertainment."
+   },
+   {
+    "name": "Delivery",
+    "desc": "Local delivery on your new appliance."
+   },
+   {
+    "name": "Installation",
+    "desc": "Set-up and hook-up of new appliances."
+   },
+   {
+    "name": "Service",
+    "desc": "Help with the appliances you bought here."
+   }
+  ],
+  "hours": {
+   "monday": "10 AM-5 PM",
+   "tuesday": "10 AM-5 PM",
+   "wednesday": "10 AM-5 PM",
+   "thursday": "10 AM-5 PM",
+   "friday": "10 AM-5 PM",
+   "saturday": "10 AM-3 PM",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "site is down (connection error)"
+ ],
+ "family": "warm",
+ "photos": []
+}

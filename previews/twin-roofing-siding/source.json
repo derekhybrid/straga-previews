@@ -1,0 +1,62 @@
+{
+ "content": {
+  "score": 100,
+  "reasons": [
+   "site is down (connection error)"
+  ],
+  "name": "Twin Roofing & Siding",
+  "category": "Roofing contractor",
+  "city": "Toms River",
+  "state": "NJ",
+  "phone": "(732) 240-3780",
+  "address": "100 NJ-37, Toms River, NJ 08753",
+  "url": "http://www.twininc.com/",
+  "tagline": "Roofing and siding in Toms River and Ocean County",
+  "about": "Twin Roofing & Siding is a roofing and siding contractor based on Route 37 in Toms River, NJ. They work on residential roofs and exteriors across Ocean County. Call for an estimate.",
+  "services": [
+   {
+    "name": "Roof Replacement",
+    "desc": "Full tear-off and new roof installation."
+   },
+   {
+    "name": "Roof Repair",
+    "desc": "Leaks, missing shingles and storm damage."
+   },
+   {
+    "name": "Siding",
+    "desc": "Siding installation and replacement."
+   },
+   {
+    "name": "Gutters",
+    "desc": "Gutter installation and repair."
+   },
+   {
+    "name": "Storm Damage",
+    "desc": "Repairs after wind and storm damage."
+   },
+   {
+    "name": "Free Estimates",
+    "desc": "On-site estimates for your project."
+   }
+  ],
+  "hours": {
+   "monday": "9 AM-4 PM",
+   "tuesday": "9 AM-4 PM",
+   "wednesday": "9 AM-4 PM",
+   "thursday": "9 AM-4 PM",
+   "friday": "9 AM-4 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "site is down (connection error)"
+ ],
+ "family": "bold",
+ "photos": []
+}

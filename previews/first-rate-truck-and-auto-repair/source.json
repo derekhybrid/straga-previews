@@ -1,0 +1,64 @@
+{
+ "content": {
+  "score": 100,
+  "reasons": [
+   "site shows a blank page (builder script never renders)",
+   "viewport locked to 1024px"
+  ],
+  "name": "First Rate Truck and Auto Repair",
+  "category": "Auto repair shop",
+  "city": "Vineland",
+  "state": "NJ",
+  "phone": "(856) 336-2429",
+  "address": "1882b W Landis Ave, Vineland, NJ 08360",
+  "url": "http://www.firstrateautorepair.net/",
+  "tagline": "Truck and auto repair on West Landis Avenue",
+  "about": "First Rate Truck and Auto Repair is a repair shop on West Landis Avenue in Vineland, NJ, working on both trucks and passenger vehicles. The shop is open Monday through Friday. Call to set up a time.",
+  "services": [
+   {
+    "name": "Truck Repair",
+    "desc": "Repairs and service for pickups and work trucks."
+   },
+   {
+    "name": "Auto Repair",
+    "desc": "Repairs for cars, SUVs and vans."
+   },
+   {
+    "name": "Brakes",
+    "desc": "Pads, rotors, calipers and brake lines."
+   },
+   {
+    "name": "Diagnostics",
+    "desc": "Check-engine and drivability diagnosis."
+   },
+   {
+    "name": "Oil & Maintenance",
+    "desc": "Oil changes, fluids and scheduled service."
+   },
+   {
+    "name": "Suspension & Steering",
+    "desc": "Shocks, struts, ball joints and tie rods."
+   }
+  ],
+  "hours": {
+   "monday": "8 AM-5 PM",
+   "tuesday": "8 AM-5 PM",
+   "wednesday": "8 AM-5 PM",
+   "thursday": "8 AM-5 PM",
+   "friday": "8 AM-5 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "site shows a blank page (builder script never renders)",
+  "viewport locked to 1024px"
+ ],
+ "family": "bold",
+ "photos": []
+}

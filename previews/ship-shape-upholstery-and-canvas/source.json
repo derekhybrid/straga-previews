@@ -1,0 +1,90 @@
+{
+ "content": {
+  "score": 55,
+  "reasons": [
+   "Yola free-site builder",
+   "document.write",
+   "almost no content (56 words)",
+   "jQuery 1.x",
+   "pre-flexbox layout",
+   "no hero photo"
+  ],
+  "name": "Ship Shape Upholstery and Canvas",
+  "category": "Marine upholstery and canvas",
+  "city": "Barnegat",
+  "state": "NJ",
+  "phone": "(609) 203-4883",
+  "address": "9 Cedar St, Barnegat, NJ 08005",
+  "url": "https://www.shipshapeuac.com/",
+  "tagline": "Sew on and sew forth \u2014 full upholstery and canvas services",
+  "about": "Ship Shape Upholstery and Canvas, LLC provides full upholstery and canvas services from its shop on Cedar Street in Barnegat, NJ. They make enclosures, bimini tops, console covers, seat covers, windshield covers and sail covers, and repair clear vinyl, vinyl, covers, snaps and zippers. Free estimates.",
+  "services": [
+   {
+    "name": "Enclosures",
+    "desc": "Custom boat enclosures."
+   },
+   {
+    "name": "Bimini Tops",
+    "desc": "New tops and replacement canvas."
+   },
+   {
+    "name": "Center Console Covers",
+    "desc": "Fitted covers for center consoles."
+   },
+   {
+    "name": "Seat Covers",
+    "desc": "Seat covers and upholstery."
+   },
+   {
+    "name": "Windshield & Sail Covers",
+    "desc": "Windshield covers and sail covers."
+   },
+   {
+    "name": "Repairs",
+    "desc": "Clear vinyl, vinyl, covers, snaps and zippers."
+   },
+   {
+    "name": "Full Upholstery Services",
+    "desc": "Endless options \u2014 ask about your project."
+   }
+  ],
+  "hours": {
+   "monday": "11 AM-4 PM",
+   "tuesday": "11 AM-4 PM",
+   "wednesday": "11 AM-4 PM",
+   "thursday": "11 AM-4 PM",
+   "friday": "11 AM-4 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [
+   "https://www.shipshapeuac.com/resources/IMG_4777.JPG",
+   "https://www.shipshapeuac.com/resources/IMG_2541.JPG",
+   "https://www.shipshapeuac.com/resources/IMG_2547.JPG",
+   "https://www.shipshapeuac.com/resources/IMG_0558.jpg",
+   "https://www.shipshapeuac.com/resources/IMG_2379.JPG",
+   "https://www.shipshapeuac.com/resources/IMG_2174.JPG"
+  ],
+  "social": {},
+  "email": "",
+  "meta_description": ""
+ },
+ "score": 55.0,
+ "reasons": [
+  "Yola free-site builder",
+  "document.write",
+  "almost no content (56 words)",
+  "jQuery 1.x",
+  "pre-flexbox layout",
+  "no hero photo"
+ ],
+ "family": "warm",
+ "photos": [
+  "https://www.shipshapeuac.com/resources/IMG_4777.JPG",
+  "https://www.shipshapeuac.com/resources/IMG_2541.JPG",
+  "https://www.shipshapeuac.com/resources/IMG_2547.JPG",
+  "https://www.shipshapeuac.com/resources/IMG_0558.jpg",
+  "https://www.shipshapeuac.com/resources/IMG_2379.JPG",
+  "https://www.shipshapeuac.com/resources/IMG_2174.JPG"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "content": {
+  "score": 100,
+  "reasons": [
+   "domain now redirects to a parked ad page"
+  ],
+  "name": "Monty's Tire & Auto Center",
+  "category": "Tire shop",
+  "city": "Vineland",
+  "state": "NJ",
+  "phone": "(856) 692-2669",
+  "address": "1268 N Delsea Dr, Vineland, NJ 08360",
+  "url": "http://www.montystireandautocenter.com/",
+  "tagline": "Tires and auto service on North Delsea Drive",
+  "about": "Monty's Tire & Auto Center is a tire and auto service shop on North Delsea Drive in Vineland, NJ. They sell and install tires and handle general auto repair and maintenance, Monday through Friday.",
+  "services": [
+   {
+    "name": "New Tires",
+    "desc": "Tire sales for cars, SUVs and light trucks."
+   },
+   {
+    "name": "Tire Repair & Balancing",
+    "desc": "Flat repairs, mounting and balancing."
+   },
+   {
+    "name": "Wheel Alignment",
+    "desc": "Alignments to keep tires wearing evenly."
+   },
+   {
+    "name": "Brakes",
+    "desc": "Pads, rotors and brake repairs."
+   },
+   {
+    "name": "Oil Changes",
+    "desc": "Oil, filters and routine maintenance."
+   },
+   {
+    "name": "General Auto Repair",
+    "desc": "Diagnosis and repair of common problems."
+   }
+  ],
+  "hours": {
+   "monday": "8 AM-5 PM",
+   "tuesday": "8 AM-5 PM",
+   "wednesday": "8 AM-5 PM",
+   "thursday": "8 AM-5 PM",
+   "friday": "8 AM-5 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "domain now redirects to a parked ad page"
+ ],
+ "family": "bold",
+ "photos": []
+}

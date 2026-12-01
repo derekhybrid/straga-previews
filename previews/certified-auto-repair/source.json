@@ -1,0 +1,62 @@
+{
+ "content": {
+  "score": 100,
+  "reasons": [
+   "site is down (connection error)"
+  ],
+  "name": "Certified Auto Repair",
+  "category": "Auto repair shop",
+  "city": "Vineland",
+  "state": "NJ",
+  "phone": "(856) 794-8882",
+  "address": "569 N East Ave, Vineland, NJ 08360",
+  "url": "http://www.certifiedautorepairvineland.com/",
+  "tagline": "Honest auto repair on North East Avenue in Vineland",
+  "about": "Certified Auto Repair is an independent auto repair shop on North East Avenue in Vineland, NJ. The shop handles everyday maintenance and repairs for cars, SUVs and light trucks. Call ahead to book a time or stop in during business hours.",
+  "services": [
+   {
+    "name": "General Auto Repair",
+    "desc": "Diagnosis and repair for cars, SUVs and light trucks."
+   },
+   {
+    "name": "Brakes",
+    "desc": "Pads, rotors, calipers and brake fluid service."
+   },
+   {
+    "name": "Oil Changes & Maintenance",
+    "desc": "Oil, filters, fluids and scheduled maintenance."
+   },
+   {
+    "name": "Check Engine Diagnostics",
+    "desc": "Computer diagnostics to find the real problem."
+   },
+   {
+    "name": "Steering & Suspension",
+    "desc": "Shocks, struts, tie rods and alignment-related work."
+   },
+   {
+    "name": "Tires",
+    "desc": "Tire mounting, balancing and repairs."
+   }
+  ],
+  "hours": {
+   "monday": "8:30 AM-5 PM",
+   "tuesday": "8:30 AM-5 PM",
+   "wednesday": "8:30 AM-5 PM",
+   "thursday": "8:30 AM-5 PM",
+   "friday": "Closed",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "site is down (connection error)"
+ ],
+ "family": "bold",
+ "photos": []
+}

@@ -1,0 +1,84 @@
+{
+ "content": {
+  "score": 62,
+  "reasons": [
+   "no responsive CSS",
+   "copyright says 2017",
+   "GoDaddy Website Builder",
+   "<font> tags",
+   "pre-flexbox layout",
+   "tiny headings"
+  ],
+  "name": "Atlantic Air",
+  "category": "HVAC contractor",
+  "city": "Little Egg Harbor",
+  "state": "NJ",
+  "phone": "(732) 674-6844",
+  "address": "",
+  "url": "https://atlantic-air.com/",
+  "tagline": "Heating, cooling and commercial refrigeration since 1987",
+  "about": "Atlantic Air is a family-owned and operated HVAC and refrigeration company based in Little Egg Harbor, NJ, serving Ocean and Monmouth counties since 1987. Founder Paul Sielski's approach is simple: good value and solid workmanship so customers keep calling back. They offer an emergency service hotline, certified technicians, and free computerized heat loads and estimates. Bonded and fully insured; NJ HVAC Master Contractor License 19HC00210700, NJHIC #13VH03647500.",
+  "services": [
+   {
+    "name": "Residential Heating & Cooling",
+    "desc": "Air conditioning, furnace, boiler and heat pump installation and repair."
+   },
+   {
+    "name": "Commercial Heating & Cooling",
+    "desc": "Rooftop unit replacement, zoning systems and air filtration."
+   },
+   {
+    "name": "Commercial Refrigeration",
+    "desc": "Walk-in coolers and freezers, display cases and ice machines."
+   },
+   {
+    "name": "Maintenance",
+    "desc": "Heating and cooling tune-ups, thermostat installs and refrigerant charges."
+   },
+   {
+    "name": "Ice Machine Cleaning",
+    "desc": "Annual and semi-annual sanitation packages for bars and restaurants."
+   },
+   {
+    "name": "Duct Work",
+    "desc": "Duct fabrication, design and installation."
+   },
+   {
+    "name": "Smart Thermostats & Zoning",
+    "desc": "Smart thermostats, zoning systems, humidifiers and air filtration."
+   }
+  ],
+  "hours": {
+   "monday": "Open 24 hours",
+   "tuesday": "Open 24 hours",
+   "wednesday": "Open 24 hours",
+   "thursday": "Open 24 hours",
+   "friday": "Open 24 hours",
+   "saturday": "Open 24 hours",
+   "sunday": "Open 24 hours"
+  },
+  "photos": [
+   "https://atlantic-air.com/x/cdn/?https://storage.googleapis.com/production-homestead-v1-0-7/027/282027/6Y54btts/884a3996a0c6447b89d1b65924575023",
+   "https://atlantic-air.com/x/cdn/?https://storage.googleapis.com/production-homestead-v1-0-7/027/282027/6Y54btts/4138766a38cf439686977c3fa2481ad8"
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/AtlanticAir/"
+  },
+  "email": "",
+  "meta_description": ""
+ },
+ "score": 62.0,
+ "reasons": [
+  "no responsive CSS",
+  "copyright says 2017",
+  "GoDaddy Website Builder",
+  "<font> tags",
+  "pre-flexbox layout",
+  "tiny headings"
+ ],
+ "family": "bold",
+ "photos": [
+  "https://atlantic-air.com/x/cdn/?https://storage.googleapis.com/production-homestead-v1-0-7/027/282027/6Y54btts/884a3996a0c6447b89d1b65924575023",
+  "https://atlantic-air.com/x/cdn/?https://storage.googleapis.com/production-homestead-v1-0-7/027/282027/6Y54btts/4138766a38cf439686977c3fa2481ad8"
+ ]
+}
