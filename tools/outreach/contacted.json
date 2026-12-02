@@ -8,11 +8,13 @@
   "category": "Auto body shop",
   "score": 89,
   "preview_url": "https://derekhybrid.github.io/straga-previews/previews/hecks-auto/",
-  "date": "",
-  "platform": "",
-  "handle": "",
-  "status": "ready",
-  "notes": "2026-12-01: not sent, built-in browser logged out of IG and FB"
+  "date": "2026-12-02",
+  "platform": "email",
+  "handle": "contact@hecksauto.com",
+  "status": "drafted",
+  "notes": "2026-12-01: not sent, built-in browser logged out of IG and FB | Email drafted 2026-12-02",
+  "fb": "https://www.facebook.com/hecksauto/",
+  "email": "contact@hecksauto.com"
  },
  {
   "slug": "alberts-upholstery",
@@ -27,7 +29,7 @@
   "platform": "",
   "handle": "",
   "status": "ready",
-  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB"
+  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB | 2026-12-02: no email found; built-in browser logged out of IG and FB, no DM"
  },
  {
   "slug": "atlantic-air",
@@ -38,11 +40,12 @@
   "category": "HVAC contractor",
   "score": 62,
   "preview_url": "https://derekhybrid.github.io/straga-previews/previews/atlantic-air/",
-  "date": "",
-  "platform": "facebook",
-  "handle": "https://www.facebook.com/AtlanticAir/",
-  "status": "ready",
-  "notes": "no responsive CSS; copyright says 2017; GoDaddy Website Builder; <font> tags; pre-flexbox layout; tiny headings | 2026-12-01: not sent, built-in browser logged out of IG and FB"
+  "date": "2026-12-02",
+  "platform": "email",
+  "handle": "icecoldp@aol.com",
+  "status": "drafted",
+  "notes": "no responsive CSS; copyright says 2017; GoDaddy Website Builder; <font> tags; pre-flexbox layout; tiny headings | 2026-12-01: not sent, built-in browser logged out of IG and FB | Email drafted 2026-12-02",
+  "email": "icecoldp@aol.com"
  },
  {
   "slug": "certified-auto-repair",
@@ -53,11 +56,13 @@
   "category": "Auto repair shop",
   "score": 100,
   "preview_url": "https://derekhybrid.github.io/straga-previews/previews/certified-auto-repair/",
-  "date": "",
-  "platform": "",
-  "handle": "",
-  "status": "ready",
-  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB"
+  "date": "2026-12-02",
+  "platform": "email",
+  "handle": "certaut1@juno.com",
+  "status": "drafted",
+  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB | Email drafted 2026-12-02",
+  "fb": "https://www.facebook.com/100067526208090/",
+  "email": "certaut1@juno.com"
  },
  {
   "slug": "costa-marine-canvas-and-enclosures",
@@ -68,11 +73,13 @@
   "category": "Boat cover supplier",
   "score": 100,
   "preview_url": "https://derekhybrid.github.io/straga-previews/previews/costa-marine-canvas-and-enclosures/",
-  "date": "",
-  "platform": "",
-  "handle": "",
-  "status": "ready",
-  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB"
+  "date": "2026-12-02",
+  "platform": "email",
+  "handle": "info@costamarinecanvas.com",
+  "status": "drafted",
+  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB | Email drafted 2026-12-02",
+  "fb": "https://www.facebook.com/cmcanvas/",
+  "email": "info@costamarinecanvas.com"
  },
  {
   "slug": "first-rate-truck-and-auto-repair",
@@ -87,7 +94,7 @@
   "platform": "",
   "handle": "",
   "status": "ready",
-  "notes": "site shows a blank page (builder script never renders); viewport locked to 1024px | 2026-12-01: not sent, built-in browser logged out of IG and FB"
+  "notes": "site shows a blank page (builder script never renders); viewport locked to 1024px | 2026-12-01: not sent, built-in browser logged out of IG and FB | 2026-12-02: no email found; built-in browser logged out of IG and FB, no DM"
  },
  {
   "slug": "montys-tire-auto-center",
@@ -102,7 +109,7 @@
   "platform": "",
   "handle": "",
   "status": "ready",
-  "notes": "domain now redirects to a parked ad page | 2026-12-01: not sent, built-in browser logged out of IG and FB"
+  "notes": "domain now redirects to a parked ad page | 2026-12-01: not sent, built-in browser logged out of IG and FB | 2026-12-02: no email found; built-in browser logged out of IG and FB, no DM"
  },
  {
   "slug": "real-speed-automotive",
@@ -113,11 +120,13 @@
   "category": "Auto repair shop",
   "score": 100,
   "preview_url": "https://derekhybrid.github.io/straga-previews/previews/real-speed-automotive/",
-  "date": "",
-  "platform": "",
-  "handle": "",
-  "status": "ready",
-  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB"
+  "date": "2026-12-02",
+  "platform": "email",
+  "handle": "brodie@realspeedautorepair.com",
+  "status": "drafted",
+  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB | Email drafted 2026-12-02",
+  "fb": "https://www.facebook.com/RealSpeedAutomotive/",
+  "email": "brodie@realspeedautorepair.com"
  },
  {
   "slug": "ship-shape-upholstery-and-canvas",
@@ -132,7 +141,8 @@
   "platform": "",
   "handle": "",
   "status": "ready",
-  "notes": "Yola free-site builder; document.write; almost no content (56 words); jQuery 1.x; pre-flexbox layout; no hero photo | 2026-12-01: not sent, built-in browser logged out of IG and FB"
+  "notes": "Yola free-site builder; document.write; almost no content (56 words); jQuery 1.x; pre-flexbox layout; no hero photo | 2026-12-01: not sent, built-in browser logged out of IG and FB | 2026-12-02: no email found; built-in browser logged out of IG and FB, no DM",
+  "fb": "https://www.facebook.com/shipshapeuac/"
  },
  {
   "slug": "south-jersey-welding-supply",
@@ -143,11 +153,13 @@
   "category": "Welding supply store",
   "score": 100,
   "preview_url": "https://derekhybrid.github.io/straga-previews/previews/south-jersey-welding-supply/",
-  "date": "",
-  "platform": "",
-  "handle": "",
-  "status": "ready",
-  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB"
+  "date": "2026-12-02",
+  "platform": "email",
+  "handle": "sales@sjwelding.com",
+  "status": "drafted",
+  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB | Email drafted 2026-12-02",
+  "fb": "https://www.facebook.com/100050803437291/",
+  "email": "sales@sjwelding.com"
  },
  {
   "slug": "tom-phillips-appliance-tv",
@@ -158,11 +170,13 @@
   "category": "Appliance store",
   "score": 100,
   "preview_url": "https://derekhybrid.github.io/straga-previews/previews/tom-phillips-appliance-tv/",
-  "date": "",
-  "platform": "",
-  "handle": "",
-  "status": "ready",
-  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB"
+  "date": "2026-12-02",
+  "platform": "email",
+  "handle": "tomphillips1963@icloud.com",
+  "status": "drafted",
+  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB | Email drafted 2026-12-02",
+  "fb": "https://www.facebook.com/TomPhillipsApplianceAndTV/",
+  "email": "tomphillips1963@icloud.com"
  },
  {
   "slug": "twin-roofing-siding",
@@ -173,11 +187,13 @@
   "category": "Roofing contractor",
   "score": 100,
   "preview_url": "https://derekhybrid.github.io/straga-previews/previews/twin-roofing-siding/",
-  "date": "",
-  "platform": "",
-  "handle": "",
-  "status": "ready",
-  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB"
+  "date": "2026-12-02",
+  "platform": "email",
+  "handle": "info@twininc.com",
+  "status": "drafted",
+  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB | Email drafted 2026-12-02",
+  "fb": "https://www.facebook.com/TwinRoofing/",
+  "email": "info@twininc.com"
  },
  {
   "slug": "w-w-manufacturing-co",
@@ -192,7 +208,7 @@
   "platform": "",
   "handle": "",
   "status": "ready",
-  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB"
+  "notes": "site is down (connection error) | 2026-12-01: not sent, built-in browser logged out of IG and FB | 2026-12-02: no email found; built-in browser logged out of IG and FB, no DM"
  },
  {
   "slug": "lakeview-garage",
@@ -203,12 +219,13 @@
   "category": "Auto repair shop",
   "score": 43,
   "preview_url": "https://derekhybrid.github.io/straga-previews/previews/lakeview-garage/",
-  "date": "",
-  "platform": "",
-  "handle": "",
+  "date": "2026-12-02",
+  "platform": "email",
+  "handle": "lakeview_garage@verizon.net",
   "email": "lakeview_garage@verizon.net",
-  "status": "ready",
-  "notes": "not mobile-responsive (no viewport meta); default system fonts; pre-flexbox layout; no CSS motion at all"
+  "status": "drafted",
+  "notes": "not mobile-responsive (no viewport meta); default system fonts; pre-flexbox layout; no CSS motion at all | Email drafted 2026-12-02",
+  "fb": "https://www.facebook.com/100063718953159/"
  },
  {
   "slug": "profix-car-care",
@@ -224,7 +241,7 @@
   "handle": "",
   "email": "",
   "status": "ready",
-  "notes": "not mobile-responsive (no viewport meta); almost no content (3 words); no doctype (quirks mode); default system fonts; pre-flexbox layout; no hero photo; no CSS motion at all"
+  "notes": "not mobile-responsive (no viewport meta); almost no content (3 words); no doctype (quirks mode); default system fonts; pre-flexbox layout; no hero photo; no CSS motion at all | 2026-12-02: no email found; built-in browser logged out of IG and FB, no DM"
  },
  {
   "slug": "elite-complete-auto-care",
@@ -240,7 +257,8 @@
   "handle": "",
   "email": "",
   "status": "ready",
-  "notes": "not mobile-responsive (no viewport meta); bgcolor; table layout; default system fonts; no social links; pre-flexbox layout; no hero photo"
+  "notes": "not mobile-responsive (no viewport meta); bgcolor; table layout; default system fonts; no social links; pre-flexbox layout; no hero photo | 2026-12-02: no email found; built-in browser logged out of IG and FB, no DM",
+  "fb": "https://www.facebook.com/100089393513643/"
  },
  {
   "slug": "dirkes-used-auto-parts-and-u-pull-it",
@@ -251,12 +269,13 @@
   "category": "Used auto parts store",
   "score": 100,
   "preview_url": "https://derekhybrid.github.io/straga-previews/previews/dirkes-used-auto-parts-and-u-pull-it/",
-  "date": "",
-  "platform": "",
-  "handle": "",
-  "email": "",
-  "status": "ready",
-  "notes": "site never finishes loading (page hangs blank)"
+  "date": "2026-12-02",
+  "platform": "email",
+  "handle": "dirkesauto@gmail.com",
+  "email": "dirkesauto@gmail.com",
+  "status": "drafted",
+  "notes": "site never finishes loading (page hangs blank) | Email drafted 2026-12-02",
+  "fb": "https://www.facebook.com/100063519611627/"
  },
  {
   "slug": "kiker-sheet-metal-co",
@@ -272,7 +291,7 @@
   "handle": "",
   "email": "",
   "status": "ready",
-  "notes": "no HTTPS; not mobile-responsive (no viewport meta); FrontPage; <font> tags; <center> tags; bgcolor; almost no content (53 words); no doctype (quirks mode); default system fonts; no social links; pre-flexbox layout; no hero photo; no CSS motion at all"
+  "notes": "no HTTPS; not mobile-responsive (no viewport meta); FrontPage; <font> tags; <center> tags; bgcolor; almost no content (53 words); no doctype (quirks mode); default system fonts; no social links; pre-flexbox layout; no hero photo; no CSS motion at all | 2026-12-02: no email found; built-in browser logged out of IG and FB, no DM"
  },
  {
   "slug": "affordable-tire-of-millville",
@@ -288,7 +307,8 @@
   "handle": "https://www.facebook.com/pages/Affordable-Tire/271080679677623",
   "email": "",
   "status": "ready",
-  "notes": "copyright says 2007; Webs.com; tiny headings"
+  "notes": "copyright says 2007; Webs.com; tiny headings | 2026-12-02: no email found; built-in browser logged out of IG and FB, no DM",
+  "fb": "https://www.facebook.com/100063619326216/"
  },
  {
   "slug": "south-jersey-auto-body-and-custom-painting",
@@ -299,12 +319,13 @@
   "category": "Auto body shop",
   "score": 100,
   "preview_url": "https://derekhybrid.github.io/straga-previews/previews/south-jersey-auto-body-and-custom-painting/",
-  "date": "",
-  "platform": "",
-  "handle": "",
-  "email": "",
-  "status": "ready",
-  "notes": "site is down (connection refused)"
+  "date": "2026-12-02",
+  "platform": "email",
+  "handle": "jlh3258@aol.com",
+  "email": "jlh3258@aol.com",
+  "status": "drafted",
+  "notes": "site is down (connection refused) | Email drafted 2026-12-02",
+  "fb": "https://www.facebook.com/100063581200181/"
  },
  {
   "slug": "somers-point-marina",
@@ -315,12 +336,13 @@
   "category": "Marina",
   "score": 100,
   "preview_url": "https://derekhybrid.github.io/straga-previews/previews/somers-point-marina/",
-  "date": "",
-  "platform": "",
-  "handle": "",
-  "email": "",
-  "status": "ready",
-  "notes": "site shows a browser security error (TLS certificate is for a different domain)"
+  "date": "2026-12-02",
+  "platform": "email",
+  "handle": "office@somerspointmarina.com",
+  "email": "office@somerspointmarina.com",
+  "status": "drafted",
+  "notes": "site shows a browser security error (TLS certificate is for a different domain) | Email drafted 2026-12-02",
+  "fb": "https://www.facebook.com/somerspointmarina/"
  },
  {
   "slug": "buds-outboard-marine-inc",
@@ -331,12 +353,12 @@
   "category": "Boat dealer",
   "score": 71,
   "preview_url": "https://derekhybrid.github.io/straga-previews/previews/buds-outboard-marine-inc/",
-  "date": "",
-  "platform": "",
-  "handle": "",
+  "date": "2026-12-02",
+  "platform": "email",
+  "handle": "service@budsoutboardmarine.com",
   "email": "service@budsoutboardmarine.com",
-  "status": "ready",
-  "notes": "no HTTPS; not mobile-responsive (no viewport meta); GoDaddy builder; <font> tags; pre-flexbox layout; broken image links"
+  "status": "drafted",
+  "notes": "no HTTPS; not mobile-responsive (no viewport meta); GoDaddy builder; <font> tags; pre-flexbox layout; broken image links | Email drafted 2026-12-02"
  },
  {
   "slug": "auto-tech-tire-service-center",
@@ -347,11 +369,12 @@
   "category": "Auto repair shop",
   "score": 100,
   "preview_url": "https://derekhybrid.github.io/straga-previews/previews/auto-tech-tire-service-center/",
-  "date": "",
-  "platform": "",
-  "handle": "",
-  "email": "",
-  "status": "ready",
-  "notes": "site shows 'SITE NOT FOUND' (404 from host)"
+  "date": "2026-12-02",
+  "platform": "email",
+  "handle": "autotechnj@verizon.net",
+  "email": "autotechnj@verizon.net",
+  "status": "drafted",
+  "notes": "site shows 'SITE NOT FOUND' (404 from host) | Email drafted 2026-12-02",
+  "fb": "https://www.facebook.com/AutoTechinSomerspoint/"
  }
 ]
