@@ -1,0 +1,86 @@
+{
+ "content": {
+  "score": 100,
+  "reasons": [
+   "no HTTPS",
+   "not mobile-responsive (no viewport meta)",
+   "FrontPage",
+   "<font> tags",
+   "<center> tags",
+   "bgcolor",
+   "almost no content (53 words)",
+   "no doctype (quirks mode)",
+   "default system fonts",
+   "no social links",
+   "pre-flexbox layout",
+   "no hero photo",
+   "no CSS motion at all"
+  ],
+  "name": "Kiker Sheet Metal Co",
+  "category": "Sheet metal contractor",
+  "city": "Pleasantville",
+  "state": "NJ",
+  "phone": "(609) 641-4890",
+  "address": "6 S New Rd, Pleasantville, NJ 08232",
+  "url": "http://kikerduct.com/",
+  "tagline": "Custom sheet metal, ductwork and stainless fabrication in Pleasantville",
+  "about": "Kiker Sheet Metal Co is a sheet metal contractor on South New Road in Pleasantville, NJ. The shop fabricates custom ductwork for heating, ventilating and air conditioning, cuts shapes on a computer plasma table, and fabricates and installs stainless steel and food service equipment. It also handles all phases of welding, architectural metal and metal roofing, and holds a casino service license.",
+  "services": [
+   {
+    "name": "HVAC Ductwork",
+    "desc": "Custom fabricated duct work for heating, ventilating and air conditioning."
+   },
+   {
+    "name": "Computer Plasma Cutting",
+    "desc": "Precision plasma cutting of all shapes."
+   },
+   {
+    "name": "Stainless Steel Fabrication",
+    "desc": "Fabrication and installation of stainless steel work."
+   },
+   {
+    "name": "Food Service Equipment",
+    "desc": "Custom stainless equipment for commercial kitchens."
+   },
+   {
+    "name": "Welding",
+    "desc": "All phases of welding."
+   },
+   {
+    "name": "Architectural Metal & Roofing",
+    "desc": "Architectural metal work and metal roofing."
+   }
+  ],
+  "hours": {
+   "monday": "6:30 AM-3:30 PM",
+   "tuesday": "6:30 AM-3:30 PM",
+   "wednesday": "6:30 AM-3:30 PM",
+   "thursday": "6:30 AM-3:30 PM",
+   "friday": "6:30 AM-3:30 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "no HTTPS",
+  "not mobile-responsive (no viewport meta)",
+  "FrontPage",
+  "<font> tags",
+  "<center> tags",
+  "bgcolor",
+  "almost no content (53 words)",
+  "no doctype (quirks mode)",
+  "default system fonts",
+  "no social links",
+  "pre-flexbox layout",
+  "no hero photo",
+  "no CSS motion at all"
+ ],
+ "family": "bold",
+ "photos": []
+}

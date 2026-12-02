@@ -1,0 +1,62 @@
+{
+ "content": {
+  "score": 100,
+  "reasons": [
+   "site never finishes loading (page hangs blank)"
+  ],
+  "name": "Dirkes Used Auto Parts and u-pull-it",
+  "category": "Used auto parts store",
+  "city": "Mays Landing",
+  "state": "NJ",
+  "phone": "(609) 625-1718",
+  "address": "6935 Black Horse Pike, Mays Landing, NJ 08330",
+  "url": "http://www.dirkesautoparts.com/",
+  "tagline": "Used auto parts and a u-pull-it yard on the Black Horse Pike",
+  "about": "Dirkes Used Auto Parts is a used auto parts store and u-pull-it yard on the Black Horse Pike in Mays Landing, NJ. Customers can have parts pulled for them or bring their own tools and pull parts themselves from the yard. The yard is open seven days a week.",
+  "services": [
+   {
+    "name": "Used Auto Parts",
+    "desc": "Recycled parts for cars, trucks and SUVs."
+   },
+   {
+    "name": "U-Pull-It Yard",
+    "desc": "Bring your tools and pull the part yourself."
+   },
+   {
+    "name": "Parts Pulled For You",
+    "desc": "Have the yard pull the part you need."
+   },
+   {
+    "name": "Engines & Transmissions",
+    "desc": "Used drivetrain components from yard vehicles."
+   },
+   {
+    "name": "Body Parts",
+    "desc": "Doors, fenders, bumpers, lights and glass."
+   },
+   {
+    "name": "Wheels & Tires",
+    "desc": "Used wheels and tires from yard inventory."
+   }
+  ],
+  "hours": {
+   "monday": "9 AM-5 PM",
+   "tuesday": "9 AM-5 PM",
+   "wednesday": "9 AM-4 PM",
+   "thursday": "9 AM-5 PM",
+   "friday": "9 AM-4 PM",
+   "saturday": "9 AM-4:30 PM",
+   "sunday": "9 AM-2:30 PM"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "site never finishes loading (page hangs blank)"
+ ],
+ "family": "bold",
+ "photos": []
+}

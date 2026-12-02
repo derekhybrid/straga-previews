@@ -1,0 +1,58 @@
+{
+ "content": {
+  "score": 100,
+  "reasons": [
+   "site shows a browser security error (TLS certificate is for a different domain)"
+  ],
+  "name": "Somers Point Marina",
+  "category": "Marina",
+  "city": "Somers Point",
+  "state": "NJ",
+  "phone": "(609) 927-5900",
+  "address": "830 Bay Ave, Somers Point, NJ 08244",
+  "url": "http://www.somerspointmarina.com/",
+  "tagline": "Slips, service and storage on Bay Avenue in Somers Point",
+  "about": "Somers Point Marina is a marina on Bay Avenue in Somers Point, NJ, on Great Egg Harbor Bay. The marina offers boat slips, boat service and storage for the local boating community. Call or stop by the office during business hours for slip availability and service.",
+  "services": [
+   {
+    "name": "Boat Slips",
+    "desc": "Seasonal and transient dockage on the bay."
+   },
+   {
+    "name": "Boat Service & Repair",
+    "desc": "Maintenance and repairs for boats and engines."
+   },
+   {
+    "name": "Winter Storage",
+    "desc": "Off-season storage and winterization."
+   },
+   {
+    "name": "Haul Out & Launch",
+    "desc": "Hauling and launching for service and storage."
+   },
+   {
+    "name": "Dockside Help",
+    "desc": "A staffed office during business hours for slips and service questions."
+   }
+  ],
+  "hours": {
+   "monday": "8 AM-5 PM",
+   "tuesday": "8 AM-5 PM",
+   "wednesday": "8 AM-5 PM",
+   "thursday": "8 AM-5 PM",
+   "friday": "8 AM-5 PM",
+   "saturday": "8 AM-1 PM",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "site shows a browser security error (TLS certificate is for a different domain)"
+ ],
+ "family": "sharp",
+ "photos": []
+}

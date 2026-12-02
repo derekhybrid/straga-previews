@@ -1,0 +1,74 @@
+{
+ "content": {
+  "score": 72,
+  "reasons": [
+   "not mobile-responsive (no viewport meta)",
+   "almost no content (3 words)",
+   "no doctype (quirks mode)",
+   "default system fonts",
+   "pre-flexbox layout",
+   "no hero photo",
+   "no CSS motion at all"
+  ],
+  "name": "Profix Car Care",
+  "category": "Auto repair shop",
+  "city": "Hammonton",
+  "state": "NJ",
+  "phone": "(609) 214-8355",
+  "address": "196 Weymouth Rd, Hammonton, NJ 08037",
+  "url": "http://www.profixcarcare.com/main.php",
+  "tagline": "Honest, low-rate auto repair on Weymouth Road in Hammonton",
+  "about": "Profix Car Care is an auto repair shop at 196 Weymouth Road in Hammonton, NJ. The shop does maintenance and repairs on cars and light trucks, offers free estimates, and keeps its rates low. Call to set up a time or stop in during business hours.",
+  "services": [
+   {
+    "name": "General Auto Repair",
+    "desc": "Diagnosis and repair for cars and light trucks."
+   },
+   {
+    "name": "Maintenance",
+    "desc": "Oil changes, filters, fluids and scheduled service."
+   },
+   {
+    "name": "Brakes",
+    "desc": "Pads, rotors and brake system repairs."
+   },
+   {
+    "name": "Check Engine Diagnostics",
+    "desc": "Scans and testing to track down warning lights."
+   },
+   {
+    "name": "Steering & Suspension",
+    "desc": "Shocks, struts, tie rods and related repairs."
+   },
+   {
+    "name": "Free Estimates",
+    "desc": "Written estimates before any work begins."
+   }
+  ],
+  "hours": {
+   "monday": "8:30 AM-5:30 PM",
+   "tuesday": "8:30 AM-5:30 PM",
+   "wednesday": "8:30 AM-5:30 PM",
+   "thursday": "8:30 AM-5:30 PM",
+   "friday": "8:30 AM-5:30 PM",
+   "saturday": "8:30 AM-3 PM",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "meta_description": ""
+ },
+ "score": 72.0,
+ "reasons": [
+  "not mobile-responsive (no viewport meta)",
+  "almost no content (3 words)",
+  "no doctype (quirks mode)",
+  "default system fonts",
+  "pre-flexbox layout",
+  "no hero photo",
+  "no CSS motion at all"
+ ],
+ "family": "bold",
+ "photos": []
+}

@@ -1,0 +1,62 @@
+{
+ "content": {
+  "score": 100,
+  "reasons": [
+   "site shows 'SITE NOT FOUND' (404 from host)"
+  ],
+  "name": "Auto Tech Tire & Service Center",
+  "category": "Auto repair shop",
+  "city": "Somers Point",
+  "state": "NJ",
+  "phone": "(609) 653-1011",
+  "address": "700 New Rd, Somers Point, NJ 08244",
+  "url": "http://www.autotechtireandservice.com/",
+  "tagline": "Tires and auto repair on New Road in Somers Point",
+  "about": "Auto Tech Tire & Service Center is an independent auto repair and tire shop on New Road in Somers Point, NJ. The shop handles everyday maintenance and repairs for cars, SUVs and light trucks along with tire sales and service. Call ahead to book a time or stop in during business hours.",
+  "services": [
+   {
+    "name": "Tires",
+    "desc": "Tire sales, mounting, balancing and repairs."
+   },
+   {
+    "name": "General Auto Repair",
+    "desc": "Diagnosis and repair for cars, SUVs and light trucks."
+   },
+   {
+    "name": "Brakes",
+    "desc": "Pads, rotors, calipers and brake fluid service."
+   },
+   {
+    "name": "Oil Changes & Maintenance",
+    "desc": "Oil, filters, fluids and scheduled maintenance."
+   },
+   {
+    "name": "Check Engine Diagnostics",
+    "desc": "Computer diagnostics to find the real problem."
+   },
+   {
+    "name": "Steering, Suspension & Alignment",
+    "desc": "Shocks, struts, tie rods and alignment-related work."
+   }
+  ],
+  "hours": {
+   "monday": "8 AM-6 PM",
+   "tuesday": "8 AM-6 PM",
+   "wednesday": "8 AM-6 PM",
+   "thursday": "8 AM-6 PM",
+   "friday": "8 AM-6 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "site shows 'SITE NOT FOUND' (404 from host)"
+ ],
+ "family": "bold",
+ "photos": []
+}

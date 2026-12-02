@@ -1,0 +1,62 @@
+{
+ "content": {
+  "score": 100,
+  "reasons": [
+   "site is down (connection refused)"
+  ],
+  "name": "South Jersey Auto Body And Custom Painting",
+  "category": "Auto body shop",
+  "city": "Galloway",
+  "state": "NJ",
+  "phone": "(609) 965-7850",
+  "address": "719 W White Horse Pike, Cologne, NJ 08213",
+  "url": "http://southjerseyautobody.net/",
+  "tagline": "Collision repair and custom paint on the White Horse Pike in Cologne",
+  "about": "South Jersey Auto Body And Custom Painting is an auto body shop on the White Horse Pike in Cologne, in Galloway Township, NJ. The shop handles collision repair and body work along with custom painting for cars and trucks. Call ahead or stop in during business hours for an estimate.",
+  "services": [
+   {
+    "name": "Collision Repair",
+    "desc": "Body and frame repair after an accident."
+   },
+   {
+    "name": "Custom Painting",
+    "desc": "Custom paint work and color matching."
+   },
+   {
+    "name": "Dent & Scratch Repair",
+    "desc": "Repairs to dents, dings and scratched panels."
+   },
+   {
+    "name": "Bumper Repair",
+    "desc": "Bumper repair and replacement."
+   },
+   {
+    "name": "Refinishing",
+    "desc": "Panel refinishing and clear coat."
+   },
+   {
+    "name": "Estimates",
+    "desc": "Estimates for insurance and out-of-pocket repairs."
+   }
+  ],
+  "hours": {
+   "monday": "8 AM-5 PM",
+   "tuesday": "8 AM-5 PM",
+   "wednesday": "8 AM-5 PM",
+   "thursday": "8 AM-5 PM",
+   "friday": "8 AM-5 PM",
+   "saturday": "8:30-11 AM",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "site is down (connection refused)"
+ ],
+ "family": "bold",
+ "photos": []
+}

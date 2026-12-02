@@ -1,0 +1,80 @@
+{
+ "content": {
+  "score": 71,
+  "reasons": [
+   "no HTTPS",
+   "not mobile-responsive (no viewport meta)",
+   "GoDaddy builder",
+   "<font> tags",
+   "pre-flexbox layout",
+   "broken image links"
+  ],
+  "name": "Bud's Outboard Marine Inc.",
+  "category": "Boat dealer",
+  "city": "Ocean City",
+  "state": "NJ",
+  "phone": "(609) 398-1312",
+  "address": "97 W 9th St, Ocean City, NJ 08226",
+  "url": "http://www.budsoutboardmarine.com/",
+  "tagline": "Evinrude and Johnson outboard specialists in Ocean City",
+  "about": "Bud's Outboard Marine is a boat dealer and service shop on West 9th Street in Ocean City, NJ. Its factory-trained, certified service department works on Evinrude and Johnson outboards, including two-stroke and fuel-injected Ficht, FFI, DI, E-TEC and G2 engines. The shop handles maintenance, repairs, warranty work, storage, bottom painting, winterization, spring service and electronics installation, and specializes in E-TEC and E-TEC G2 repowers.",
+  "services": [
+   {
+    "name": "Outboard Service & Repair",
+    "desc": "Maintenance and repairs on Evinrude and Johnson outboards."
+   },
+   {
+    "name": "E-TEC & G2 Repowers",
+    "desc": "Evinrude E-TEC and E-TEC G2 repower specialists."
+   },
+   {
+    "name": "Warranty Service",
+    "desc": "Factory-trained, certified warranty work."
+   },
+   {
+    "name": "Winterization & Spring Service",
+    "desc": "Seasonal prep so the boat is ready when you are."
+   },
+   {
+    "name": "Storage",
+    "desc": "Boat storage for the off-season."
+   },
+   {
+    "name": "Bottom Painting",
+    "desc": "Bottom paint and boat handling."
+   },
+   {
+    "name": "Electronics Installation",
+    "desc": "Marine electronics installed and set up."
+   },
+   {
+    "name": "Boat Sales",
+    "desc": "Boats and engines for sale."
+   }
+  ],
+  "hours": {
+   "monday": "Closed",
+   "tuesday": "9 AM-5 PM",
+   "wednesday": "9 AM-5 PM",
+   "thursday": "9 AM-5 PM",
+   "friday": "9 AM-5 PM",
+   "saturday": "9 AM-5 PM",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "service@budsoutboardmarine.com",
+  "meta_description": ""
+ },
+ "score": 71.0,
+ "reasons": [
+  "no HTTPS",
+  "not mobile-responsive (no viewport meta)",
+  "GoDaddy builder",
+  "<font> tags",
+  "pre-flexbox layout",
+  "broken image links"
+ ],
+ "family": "bold",
+ "photos": []
+}

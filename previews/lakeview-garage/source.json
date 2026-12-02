@@ -1,0 +1,72 @@
+{
+ "content": {
+  "score": 43,
+  "reasons": [
+   "not mobile-responsive (no viewport meta)",
+   "default system fonts",
+   "pre-flexbox layout",
+   "no CSS motion at all"
+  ],
+  "name": "Lakeview Garage",
+  "category": "Auto repair shop",
+  "city": "Hammonton",
+  "state": "NJ",
+  "phone": "(609) 561-1251",
+  "address": "500 S White Horse Pike, Hammonton, NJ 08037",
+  "url": "http://lakeviewgarage.com/",
+  "tagline": "Car, truck and diesel repair on the White Horse Pike in Hammonton",
+  "about": "Lakeview Garage is an independent repair shop on the White Horse Pike in Hammonton, NJ. The shop works on cars, light trucks and diesel equipment, from computer diagnostics and preventive maintenance to tractor and trailer work. It also handles federal inspections for commercial trucks and New Jersey diesel emission inspections, and offers towing, equipment transport and off-road recovery.",
+  "services": [
+   {
+    "name": "Auto & Diesel Repair",
+    "desc": "Repairs for cars, light trucks and diesel vehicles."
+   },
+   {
+    "name": "Computer Diagnostics",
+    "desc": "Diagnostic scans to find the real cause of a problem."
+   },
+   {
+    "name": "Preventive Maintenance",
+    "desc": "Oil, filters, fluids and scheduled service."
+   },
+   {
+    "name": "Tractor & Trailer Service",
+    "desc": "Repairs and maintenance for tractors and trailers."
+   },
+   {
+    "name": "Commercial Truck Inspections",
+    "desc": "Federal inspections and NJ diesel emission inspections."
+   },
+   {
+    "name": "Towing & Recovery",
+    "desc": "Car and tractor swaps, equipment transport and 4x4 off-road recovery."
+   },
+   {
+    "name": "Used Cars & Trucks",
+    "desc": "Used vehicles for sale on the lot."
+   }
+  ],
+  "hours": {
+   "monday": "8 AM-5 PM",
+   "tuesday": "8 AM-5 PM",
+   "wednesday": "8 AM-5 PM",
+   "thursday": "8 AM-5 PM",
+   "friday": "8 AM-4 PM",
+   "saturday": "9 AM-3 PM",
+   "sunday": "9 AM-12 PM"
+  },
+  "photos": [],
+  "social": {},
+  "email": "lakeview_garage@verizon.net",
+  "meta_description": ""
+ },
+ "score": 43.0,
+ "reasons": [
+  "not mobile-responsive (no viewport meta)",
+  "default system fonts",
+  "pre-flexbox layout",
+  "no CSS motion at all"
+ ],
+ "family": "bold",
+ "photos": []
+}
