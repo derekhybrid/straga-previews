@@ -1,0 +1,68 @@
+{
+ "content": {
+  "name": "Ulmer's Appliance Service",
+  "category": "Appliance repair service",
+  "city": "Ocean City",
+  "state": "NJ",
+  "phone": "(609) 399-4398",
+  "address": "3333 West Ave, Ocean City, NJ 08226",
+  "url": "https://ulmersapplianceservice.com/",
+  "tagline": "Family-owned appliance repair in Ocean City since 1974",
+  "about": "Ulmer's Appliance Service is a family-owned appliance repair business at 3333 West Avenue in Ocean City, NJ, repairing ranges and other household appliances since 1974. The technicians handle gas and electric stove repairs, burner and igniter replacement, oven temperature calibration and control panel fixes, with prompt service and honest pricing. The shop is open Monday through Friday.",
+  "hours": {
+   "monday": "9 AM-4 PM",
+   "tuesday": "9 AM-4 PM",
+   "wednesday": "9 AM-4 PM",
+   "thursday": "9 AM-4 PM",
+   "friday": "9 AM-4 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "score": 57,
+  "reasons": [
+   "GoDaddy builder",
+   "'coming soon' placeholder page",
+   "no images",
+   "almost no content (10 words)"
+  ],
+  "services": [
+   {
+    "name": "Gas Stove Repair",
+    "desc": "Diagnosis and repair of gas ranges and cooktops."
+   },
+   {
+    "name": "Electric Stove Repair",
+    "desc": "Troubleshooting and repairs for electric ranges."
+   },
+   {
+    "name": "Burner & Igniter Replacement",
+    "desc": "New burners and igniters for ranges that will not light."
+   },
+   {
+    "name": "Oven Calibration",
+    "desc": "Fixing uneven heating and temperature problems."
+   },
+   {
+    "name": "Control Panel Repair",
+    "desc": "Repairs to range control panels and switches."
+   },
+   {
+    "name": "Household Appliance Repair",
+    "desc": "Service for other major kitchen and laundry appliances."
+   }
+  ],
+  "meta_description": ""
+ },
+ "score": 57.0,
+ "reasons": [
+  "GoDaddy builder",
+  "'coming soon' placeholder page",
+  "no images",
+  "almost no content (10 words)"
+ ],
+ "family": "bold",
+ "photos": []
+}

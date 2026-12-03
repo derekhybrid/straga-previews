@@ -1,0 +1,92 @@
+{
+ "content": {
+  "name": "CityWide Service Center",
+  "category": "Auto repair shop",
+  "city": "Pleasantville",
+  "state": "NJ",
+  "phone": "(609) 641-1377",
+  "address": "407 S New Rd, Pleasantville, NJ 08232",
+  "url": "http://www.citywideservicecenter.com/",
+  "tagline": "Quality repair at a fair price on New Road in Pleasantville",
+  "about": "CityWide Service Center is an auto repair shop at 407 South New Road in Pleasantville, NJ. The shop handles routine maintenance and repairs on cars and trucks, from oil changes and brakes to engine and transmission swaps and fuel system work, with a focus on quick turnaround to keep you on the road. It is open six days a week.",
+  "hours": {
+   "monday": "9 AM-6 PM",
+   "tuesday": "9 AM-6 PM",
+   "wednesday": "9 AM-6 PM",
+   "thursday": "9 AM-6 PM",
+   "friday": "9 AM-6 PM",
+   "saturday": "9 AM-4 PM",
+   "sunday": "Closed"
+  },
+  "photos": [
+   "https://www.citywideservicecenter.com/uploads/6/5/1/1/6511123/front-2-1_orig.png",
+   "https://www.citywideservicecenter.com/uploads/6/5/1/1/6511123/front-1-1_orig.png",
+   "https://www.citywideservicecenter.com/uploads/6/5/1/1/6511123/front-1-2_orig.png",
+   "https://www.citywideservicecenter.com/uploads/6/5/1/1/6511123/published/banner-img2-1.png"
+  ],
+  "social": {},
+  "email": "",
+  "score": 69,
+  "reasons": [
+   "copyright says 2015",
+   "Weebly",
+   "<font> tags",
+   "'under construction'",
+   "jQuery 1.x",
+   "no social links",
+   "pre-flexbox layout"
+  ],
+  "services": [
+   {
+    "name": "Auto Repair",
+    "desc": "Oil changes, exhaust, mufflers and general repairs."
+   },
+   {
+    "name": "Steering & Suspension",
+    "desc": "Shocks, struts and steering work for a smooth, precise ride."
+   },
+   {
+    "name": "Brakes",
+    "desc": "Brake inspection, pads, rotors and repairs."
+   },
+   {
+    "name": "A/C Service",
+    "desc": "Checks and repairs to keep your car cool."
+   },
+   {
+    "name": "Batteries",
+    "desc": "Battery testing and replacement."
+   },
+   {
+    "name": "Engine & Transmission",
+    "desc": "Engine and transmission swaps and fuel system repairs."
+   },
+   {
+    "name": "Oil Changes",
+    "desc": "Regular oil and filter changes."
+   },
+   {
+    "name": "Exhaust & Mufflers",
+    "desc": "Exhaust system and muffler repairs."
+   }
+  ],
+  "meta_description": ""
+ },
+ "score": 69.0,
+ "reasons": [
+  "copyright says 2015",
+  "Weebly",
+  "<font> tags",
+  "'under construction'",
+  "jQuery 1.x",
+  "no social links",
+  "pre-flexbox layout"
+ ],
+ "family": "bold",
+ "photos": [
+  "https://www.citywideservicecenter.com/uploads/6/5/1/1/6511123/front-2-1_orig.png",
+  "https://www.citywideservicecenter.com/uploads/6/5/1/1/6511123/front-1-1_orig.png",
+  "https://www.citywideservicecenter.com/uploads/6/5/1/1/6511123/front-1-2_orig.png",
+  "https://www.citywideservicecenter.com/uploads/6/5/1/1/6511123/published/banner-img2-1.png"
+ ]
+}

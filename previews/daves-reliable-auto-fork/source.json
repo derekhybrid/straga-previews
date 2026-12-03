@@ -1,0 +1,62 @@
+{
+ "content": {
+  "name": "Dave's Reliable Auto & Fork",
+  "category": "Auto repair shop",
+  "city": "Bridgeton",
+  "state": "NJ",
+  "phone": "(856) 451-6453",
+  "address": "444 Landis Ave, Bridgeton, NJ 08302",
+  "url": "http://www.davesreliableauto.webs.com/",
+  "tagline": "Auto and forklift repair on Landis Avenue in Bridgeton",
+  "about": "Dave's Reliable Auto & Fork is an independent repair shop at 444 Landis Avenue in Bridgeton, NJ. The shop works on cars and light trucks as well as forklifts, handling everyday maintenance and repairs. Call ahead or stop in Tuesday through Friday during business hours.",
+  "hours": {
+   "monday": "Closed",
+   "tuesday": "8 AM-5 PM",
+   "wednesday": "8 AM-5 PM",
+   "thursday": "8 AM-5 PM",
+   "friday": "8 AM-5 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "score": 100,
+  "reasons": [
+   "site is down (webs.com host no longer serves the page)"
+  ],
+  "services": [
+   {
+    "name": "General Auto Repair",
+    "desc": "Diagnosis and repair for cars and light trucks."
+   },
+   {
+    "name": "Forklift Repair",
+    "desc": "Service and repairs for forklifts and lift equipment."
+   },
+   {
+    "name": "Maintenance",
+    "desc": "Oil changes, filters, fluids and scheduled service."
+   },
+   {
+    "name": "Brakes",
+    "desc": "Pads, rotors and brake system repairs."
+   },
+   {
+    "name": "Steering & Suspension",
+    "desc": "Shocks, struts, tie rods and related repairs."
+   },
+   {
+    "name": "Check Engine Diagnostics",
+    "desc": "Scans and testing to track down warning lights."
+   }
+  ],
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "site is down (webs.com host no longer serves the page)"
+ ],
+ "family": "bold",
+ "photos": []
+}

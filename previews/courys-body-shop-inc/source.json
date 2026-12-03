@@ -1,0 +1,90 @@
+{
+ "content": {
+  "name": "Coury's Body Shop Inc",
+  "category": "Auto body shop",
+  "city": "Toms River",
+  "state": "NJ",
+  "phone": "(732) 244-9700",
+  "address": "11 James St, Toms River, NJ 08753",
+  "url": "http://www.courys.com/",
+  "tagline": "Family-owned collision repair on James Street in Toms River",
+  "about": "Coury's Body Shop is a family-owned collision repair shop at 11 James Street in Toms River, NJ, with over 50 years of experience. The shop is approved by all insurance companies, offers complete claims service and computerized paint matching, and backs its work with a lifetime written warranty. It is open Monday through Friday.",
+  "hours": {
+   "monday": "7:30 AM-4 PM",
+   "tuesday": "7:30 AM-4 PM",
+   "wednesday": "7:30 AM-4 PM",
+   "thursday": "7:30 AM-4 PM",
+   "friday": "7:30 AM-4 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [
+   "https://courys.com/images/body-frame-work.jpg",
+   "https://courys.com/images/refinishing.jpg",
+   "https://courys.com/images/auto-parts.jpg",
+   "https://courys.com/images/gallery/thumbs/1.jpg",
+   "https://courys.com/images/gallery/thumbs/2.jpg",
+   "https://courys.com/images/gallery/thumbs/3.jpg"
+  ],
+  "social": {},
+  "email": "",
+  "score": 66,
+  "reasons": [
+   "no responsive CSS",
+   "copyright says 2019",
+   "Yellow Pages page",
+   "jQuery 1.x",
+   "default system fonts",
+   "no social links",
+   "pre-flexbox layout",
+   "no CSS motion at all"
+  ],
+  "services": [
+   {
+    "name": "Body & Frame Work",
+    "desc": "Collision repairs to manufacturer specifications."
+   },
+   {
+    "name": "Refinishing",
+    "desc": "Computerized paint matching for chips, scratches or a full repaint."
+   },
+   {
+    "name": "Insurance Claims",
+    "desc": "Complete claims service with all insurance companies."
+   },
+   {
+    "name": "Lifetime Written Warranty",
+    "desc": "Repairs backed in writing for as long as you own the car."
+   },
+   {
+    "name": "Auto Parts",
+    "desc": "Quality parts for every collision repair."
+   },
+   {
+    "name": "Estimates",
+    "desc": "Estimates on body and paint work."
+   }
+  ],
+  "meta_description": ""
+ },
+ "score": 66.0,
+ "reasons": [
+  "no responsive CSS",
+  "copyright says 2019",
+  "Yellow Pages page",
+  "jQuery 1.x",
+  "default system fonts",
+  "no social links",
+  "pre-flexbox layout",
+  "no CSS motion at all"
+ ],
+ "family": "bold",
+ "photos": [
+  "https://courys.com/images/body-frame-work.jpg",
+  "https://courys.com/images/refinishing.jpg",
+  "https://courys.com/images/auto-parts.jpg",
+  "https://courys.com/images/gallery/thumbs/1.jpg",
+  "https://courys.com/images/gallery/thumbs/2.jpg",
+  "https://courys.com/images/gallery/thumbs/3.jpg"
+ ]
+}

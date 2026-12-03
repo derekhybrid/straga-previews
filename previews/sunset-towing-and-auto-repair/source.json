@@ -1,0 +1,62 @@
+{
+ "content": {
+  "name": "Sunset Towing and Auto Repair",
+  "category": "Car repair and maintenance service",
+  "city": "Cape May",
+  "state": "NJ",
+  "phone": "(609) 884-5105",
+  "address": "650 Seashore Rd, Cape May, NJ 08204",
+  "url": "http://sunsettowingandauto.com/",
+  "tagline": "Towing and auto repair on Seashore Road in Cape May",
+  "about": "Sunset Towing and Auto Repair is a towing and repair shop at 650 Seashore Road in Cape May, NJ. The shop handles towing as well as maintenance and repairs on cars and light trucks. The shop is open six days a week; call for a tow or to set up a repair.",
+  "hours": {
+   "monday": "8 AM-5 PM",
+   "tuesday": "8 AM-5 PM",
+   "wednesday": "8 AM-5 PM",
+   "thursday": "8 AM-5 PM",
+   "friday": "8 AM-5 PM",
+   "saturday": "9 AM-3 PM",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "score": 100,
+  "reasons": [
+   "site is down (connection failed)"
+  ],
+  "services": [
+   {
+    "name": "Towing",
+    "desc": "Local towing for cars and light trucks."
+   },
+   {
+    "name": "General Auto Repair",
+    "desc": "Diagnosis and repair for cars and light trucks."
+   },
+   {
+    "name": "Maintenance",
+    "desc": "Oil changes, filters, fluids and scheduled service."
+   },
+   {
+    "name": "Brakes",
+    "desc": "Pads, rotors and brake system repairs."
+   },
+   {
+    "name": "Tires",
+    "desc": "Tire replacement, mounting and balancing."
+   },
+   {
+    "name": "Check Engine Diagnostics",
+    "desc": "Scans and testing to track down warning lights."
+   }
+  ],
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "site is down (connection failed)"
+ ],
+ "family": "bold",
+ "photos": []
+}

@@ -1,0 +1,84 @@
+{
+ "content": {
+  "name": "Garistina Upholstery LLC",
+  "category": "Upholstery shop",
+  "city": "Mount Laurel",
+  "state": "NJ",
+  "phone": "(856) 234-4460",
+  "address": "3861 Church Rd, Mount Laurel, NJ 08054",
+  "url": "http://www.garistinaupholstery.com/",
+  "tagline": "Two generations of custom upholstery in Mount Laurel",
+  "about": "Garistina Upholstery is a family upholstery shop at 3861 Church Road in Mount Laurel, NJ. Michelina and Giuseppe Garistina started the shop in Camden in the mid-1960s and moved to Mount Laurel in 1973, and their son Tony became a partner in 2001. The shop handles furniture, boat and car upholstery, custom furniture and interior design work for clients across southern New Jersey.",
+  "hours": {
+   "monday": "9 AM-5 PM",
+   "tuesday": "9 AM-5 PM",
+   "wednesday": "9 AM-5 PM",
+   "thursday": "9 AM-5 PM",
+   "friday": "9 AM-5 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [
+   "https://www.garistinaupholstery.com/uploads/2/7/3/5/27353157/8555372.jpg",
+   "https://www.garistinaupholstery.com/uploads/2/7/3/5/27353157/201641.jpg",
+   "https://www.garistinaupholstery.com/uploads/2/7/3/5/27353157/1395412782.jpg"
+  ],
+  "social": {},
+  "email": "garistina1@verizon.net",
+  "score": 72,
+  "reasons": [
+   "not mobile-responsive (no viewport meta)",
+   "Weebly",
+   "<font> tags",
+   "jQuery 1.x",
+   "default system fonts",
+   "no social links",
+   "pre-flexbox layout",
+   "tiny headings"
+  ],
+  "services": [
+   {
+    "name": "Furniture Reupholstery",
+    "desc": "New fabric and padding for sofas, chairs and antiques."
+   },
+   {
+    "name": "Custom Furniture",
+    "desc": "Pieces built to order for your space."
+   },
+   {
+    "name": "Boat Upholstery & Canvas",
+    "desc": "Canvas covers, outdoor and interior boat cushions with flow-through foam."
+   },
+   {
+    "name": "Car Interiors",
+    "desc": "Headliners, carpets, panels and convertible tops."
+   },
+   {
+    "name": "Interior Design",
+    "desc": "Help with fabrics, finishes and room design."
+   },
+   {
+    "name": "Repairs",
+    "desc": "Fixes for frames, springs and worn fabric."
+   }
+  ],
+  "meta_description": ""
+ },
+ "score": 72.0,
+ "reasons": [
+  "not mobile-responsive (no viewport meta)",
+  "Weebly",
+  "<font> tags",
+  "jQuery 1.x",
+  "default system fonts",
+  "no social links",
+  "pre-flexbox layout",
+  "tiny headings"
+ ],
+ "family": "editorial",
+ "photos": [
+  "https://www.garistinaupholstery.com/uploads/2/7/3/5/27353157/8555372.jpg",
+  "https://www.garistinaupholstery.com/uploads/2/7/3/5/27353157/201641.jpg",
+  "https://www.garistinaupholstery.com/uploads/2/7/3/5/27353157/1395412782.jpg"
+ ]
+}

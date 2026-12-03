@@ -1,0 +1,62 @@
+{
+ "content": {
+  "name": "Ocean Auto Tech",
+  "category": "Auto repair shop",
+  "city": "Brick",
+  "state": "NJ",
+  "phone": "(732) 920-6950",
+  "address": "175 Brick Blvd, Brick, NJ 08723",
+  "url": "http://oceanautotech.com/",
+  "tagline": "Auto repair and oil changes on Brick Boulevard",
+  "about": "Ocean Auto Tech is an auto repair shop at 175 Brick Boulevard in Brick, NJ. The shop handles oil changes, maintenance and repairs on cars and light trucks, and is open six days a week with Saturday morning hours.",
+  "hours": {
+   "monday": "8 AM-4 PM",
+   "tuesday": "8 AM-4 PM",
+   "wednesday": "8 AM-4 PM",
+   "thursday": "8 AM-4 PM",
+   "friday": "8 AM-4 PM",
+   "saturday": "8 AM-12 PM",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "score": 100,
+  "reasons": [
+   "site is down (connection failed)"
+  ],
+  "services": [
+   {
+    "name": "General Auto Repair",
+    "desc": "Diagnosis and repair for cars and light trucks."
+   },
+   {
+    "name": "Oil Changes",
+    "desc": "Oil, filter and fluid service."
+   },
+   {
+    "name": "Brakes",
+    "desc": "Pads, rotors and brake system repairs."
+   },
+   {
+    "name": "Steering & Suspension",
+    "desc": "Shocks, struts, tie rods and related repairs."
+   },
+   {
+    "name": "Check Engine Diagnostics",
+    "desc": "Scans and testing to track down warning lights."
+   },
+   {
+    "name": "Tires",
+    "desc": "Tire replacement, mounting and balancing."
+   }
+  ],
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "site is down (connection failed)"
+ ],
+ "family": "bold",
+ "photos": []
+}

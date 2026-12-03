@@ -1,0 +1,96 @@
+{
+ "content": {
+  "name": "RPM Service Center, Inc.",
+  "category": "Auto repair shop",
+  "city": "Egg Harbor City",
+  "state": "NJ",
+  "phone": "(609) 965-4575",
+  "address": "1401 White Horse Pike, Egg Harbor City, NJ 08215",
+  "url": "http://rpmservicecenter.com/",
+  "tagline": "Family-owned auto and diesel repair on the White Horse Pike",
+  "about": "RPM Service Center is a family-owned repair shop at 1401 White Horse Pike in Egg Harbor City, NJ, run by brothers Bob and Dave DaGrosa. The family has been in the auto repair business since 1978, and the shop services both commercial fleet vehicles and family cars. They offer aftermarket and original equipment parts, and the shop is open Monday through Friday.",
+  "hours": {
+   "monday": "8 AM-5 PM",
+   "tuesday": "8 AM-5 PM",
+   "wednesday": "8 AM-5 PM",
+   "thursday": "8 AM-5 PM",
+   "friday": "8 AM-5 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [
+   "https://rpmservicecenter.com/2021_FORD_F750_ROLLBACK_2.jpg",
+   "https://rpmservicecenter.com/IMG_5361.jpg",
+   "https://rpmservicecenter.com/publishImages/index~~element32.jpg",
+   "https://rpmservicecenter.com/2014_MUSTANG_GT.JPG"
+  ],
+  "social": {},
+  "email": "",
+  "score": 89,
+  "reasons": [
+   "not mobile-responsive (no viewport meta)",
+   "Homestead",
+   "Flash",
+   "<font> tags",
+   "bgcolor",
+   "table layout",
+   "jQuery 1.x",
+   "no social links",
+   "pre-flexbox layout"
+  ],
+  "services": [
+   {
+    "name": "Oil & Filter Changes",
+    "desc": "Routine oil, filter and fluid service."
+   },
+   {
+    "name": "Brake Systems",
+    "desc": "Pads, rotors, lines and complete brake repairs."
+   },
+   {
+    "name": "Computer Diagnostics",
+    "desc": "Scans and testing to track down warning lights and faults."
+   },
+   {
+    "name": "Diesel Engine Service",
+    "desc": "Maintenance and repair for diesel trucks and fleet vehicles."
+   },
+   {
+    "name": "A/C & Heating",
+    "desc": "Air conditioning and heating system service."
+   },
+   {
+    "name": "Exhaust Fabrication",
+    "desc": "Custom exhaust work and repairs."
+   },
+   {
+    "name": "Fleet Maintenance",
+    "desc": "Scheduled service for commercial fleet accounts."
+   },
+   {
+    "name": "Alternators, Batteries & Belts",
+    "desc": "Charging system, battery and belt and hose replacement."
+   }
+  ],
+  "meta_description": ""
+ },
+ "score": 89.0,
+ "reasons": [
+  "not mobile-responsive (no viewport meta)",
+  "Homestead",
+  "Flash",
+  "<font> tags",
+  "bgcolor",
+  "table layout",
+  "jQuery 1.x",
+  "no social links",
+  "pre-flexbox layout"
+ ],
+ "family": "bold",
+ "photos": [
+  "https://rpmservicecenter.com/2021_FORD_F750_ROLLBACK_2.jpg",
+  "https://rpmservicecenter.com/IMG_5361.jpg",
+  "https://rpmservicecenter.com/publishImages/index~~element32.jpg",
+  "https://rpmservicecenter.com/2014_MUSTANG_GT.JPG"
+ ]
+}

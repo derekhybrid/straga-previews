@@ -1,0 +1,86 @@
+{
+ "content": {
+  "name": "Coast Transmission and Performance",
+  "category": "Auto repair shop",
+  "city": "Toms River",
+  "state": "NJ",
+  "phone": "(732) 228-7841",
+  "address": "1745 Route 37 East, Toms River, NJ 08753",
+  "url": "http://coasttransmissionandperformance.com/",
+  "tagline": "Transmissions, engines and performance work since 1973",
+  "about": "Coast Transmission and Performance is a full-service auto repair shop at 1745 Route 37 East in Toms River, NJ, next to the Island Heights sign, serving the Jersey Shore since 1973. The shop is known for transmission, engine and rear end work and services all makes and models, foreign and domestic, from classic hot rods to modern fuel-injected cars. They also do restoration, high performance builds and fleet maintenance.",
+  "hours": {
+   "monday": "8 AM-5 PM",
+   "tuesday": "8 AM-5 PM",
+   "wednesday": "8 AM-5 PM",
+   "thursday": "8 AM-5 PM",
+   "friday": "8 AM-5 PM",
+   "saturday": "9 AM-1 PM",
+   "sunday": "Closed"
+  },
+  "photos": [
+   "https://coasttransmissionandperformance.com/wp-content/uploads/2012/09/storefront.jpg",
+   "https://coasttransmissionandperformance.com/wp-content/uploads/2019/06/automotiverepair.jpg",
+   "https://coasttransmissionandperformance.com/wp-content/uploads/2016/02/1955ChevyBelair454-1.jpg",
+   "https://coasttransmissionandperformance.com/wp-content/uploads/2016/02/1979TransAmontheLift.jpg",
+   "https://coasttransmissionandperformance.com/wp-content/uploads/2016/02/dodgetransmissionrebuild.jpg"
+  ],
+  "social": {},
+  "email": "",
+  "score": 35,
+  "reasons": [
+   "copyright says 2019",
+   "no social links",
+   "pre-flexbox layout"
+  ],
+  "services": [
+   {
+    "name": "Transmission Repair",
+    "desc": "Complete transmission service, repairs and rebuilds."
+   },
+   {
+    "name": "Engine Repair",
+    "desc": "Complete engine services, repairs and builds."
+   },
+   {
+    "name": "Rear End Service",
+    "desc": "Differential and rear end repairs."
+   },
+   {
+    "name": "High Performance",
+    "desc": "Superchargers, turbos, nitrous and muscle car builds."
+   },
+   {
+    "name": "Classic Car Restoration",
+    "desc": "Restoration and carburetor rebuilding for older cars."
+   },
+   {
+    "name": "Welding & Fabrication",
+    "desc": "Welding, rust repair and body panel replacement."
+   },
+   {
+    "name": "4x4 & Fleet",
+    "desc": "4x4 specialists and fleet maintenance."
+   },
+   {
+    "name": "General Auto Repair",
+    "desc": "Full-service repair for all cars and years."
+   }
+  ],
+  "meta_description": ""
+ },
+ "score": 35.0,
+ "reasons": [
+  "copyright says 2019",
+  "no social links",
+  "pre-flexbox layout"
+ ],
+ "family": "bold",
+ "photos": [
+  "https://coasttransmissionandperformance.com/wp-content/uploads/2012/09/storefront.jpg",
+  "https://coasttransmissionandperformance.com/wp-content/uploads/2019/06/automotiverepair.jpg",
+  "https://coasttransmissionandperformance.com/wp-content/uploads/2016/02/1955ChevyBelair454-1.jpg",
+  "https://coasttransmissionandperformance.com/wp-content/uploads/2016/02/1979TransAmontheLift.jpg",
+  "https://coasttransmissionandperformance.com/wp-content/uploads/2016/02/dodgetransmissionrebuild.jpg"
+ ]
+}

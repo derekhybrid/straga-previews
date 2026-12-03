@@ -1,0 +1,62 @@
+{
+ "content": {
+  "name": "Lacey Used Auto Parts Inc",
+  "category": "Used auto parts store",
+  "city": "Lanoka Harbor",
+  "state": "NJ",
+  "phone": "(609) 693-0898",
+  "address": "602 US-9, Lanoka Harbor, NJ 08734",
+  "url": "http://www.laceyusedautopartsinc.com/",
+  "tagline": "Used auto parts on Route 9 in Lanoka Harbor",
+  "about": "Lacey Used Auto Parts is a used auto parts store at 602 Route 9 in Lanoka Harbor, NJ. They sell used parts pulled from salvage vehicles for cars and light trucks. Call with your year, make and model to check what is in stock; the yard is open Monday through Friday.",
+  "hours": {
+   "monday": "8:30 AM-5 PM",
+   "tuesday": "8:30 AM-5 PM",
+   "wednesday": "8:30 AM-5 PM",
+   "thursday": "8:30 AM-5 PM",
+   "friday": "8:30 AM-5 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "score": 100,
+  "reasons": [
+   "site is down (connection failed)"
+  ],
+  "services": [
+   {
+    "name": "Used Parts",
+    "desc": "Engines, transmissions, body panels, lights and more."
+   },
+   {
+    "name": "Parts Lookup",
+    "desc": "Call with your vehicle details to check availability."
+   },
+   {
+    "name": "Engines & Transmissions",
+    "desc": "Used engines and transmissions."
+   },
+   {
+    "name": "Body Parts",
+    "desc": "Doors, fenders, bumpers, mirrors and glass."
+   },
+   {
+    "name": "Wheels & Tires",
+    "desc": "Used wheels and tires."
+   },
+   {
+    "name": "Vehicle Purchases",
+    "desc": "Buying unwanted and salvage vehicles."
+   }
+  ],
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "site is down (connection failed)"
+ ],
+ "family": "bold",
+ "photos": []
+}

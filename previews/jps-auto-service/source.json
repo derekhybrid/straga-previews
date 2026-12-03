@@ -1,0 +1,81 @@
+{
+ "content": {
+  "name": "JP's Auto Service",
+  "category": "Auto repair shop",
+  "city": "Ocean Gate",
+  "state": "NJ",
+  "phone": "(732) 269-9856",
+  "address": "200 Ocean Gate Ave, Ocean Gate, NJ 08740",
+  "url": "http://www.jerseyshoreautorepair.com/",
+  "tagline": "Father-and-son ASE certified auto repair in Ocean Gate",
+  "about": "JP's Auto Service, also known as Jersey Shore Auto Repair, is a father-and-son shop at 200 Ocean Gate Avenue in Ocean Gate, NJ, opened in 2023 after decades of working for other shops. Both are ASE certified technicians who maintain and race their own classic cars and bring the same care to customer vehicles. The shop is an AMSOIL authorized retailer and runs an oil change loyalty club.",
+  "hours": {
+   "monday": "8 AM-4 PM",
+   "tuesday": "8 AM-4 PM",
+   "wednesday": "8 AM-4 PM",
+   "thursday": "8 AM-4 PM",
+   "friday": "8 AM-4 PM",
+   "saturday": "8 AM-12 PM",
+   "sunday": "Closed"
+  },
+  "photos": [
+   "https://www.jerseyshoreautorepair.com/uploads/1/4/2/0/142069994/1663587735958_orig.jpg",
+   "https://www.jerseyshoreautorepair.com/uploads/1/4/2/0/142069994/20210629-140435_orig.jpg",
+   "https://www.jerseyshoreautorepair.com/uploads/1/4/2/0/142069994/njmp-timetrialsnationaltour-20220807-cm4-4938_orig.jpg"
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/JerseyShoreAutomotiveRepair",
+   "instagram": "https://www.instagram.com/jerseyshoreauto/"
+  },
+  "email": "JPsautoservicesNJ@gmail.com",
+  "score": 43,
+  "reasons": [
+   "Weebly",
+   "<font> tags",
+   "jQuery 1.x",
+   "pre-flexbox layout",
+   "no hero photo"
+  ],
+  "services": [
+   {
+    "name": "Brake Service",
+    "desc": "Pads, shoes, rotors, calipers, ABS and the full braking system."
+   },
+   {
+    "name": "Steering & Suspension",
+    "desc": "Shocks, struts, springs, control arms, tie rods and rack and pinion."
+   },
+   {
+    "name": "Oil Changes",
+    "desc": "Full synthetic and synthetic blend, with a loyalty club: buy five, get the sixth free."
+   },
+   {
+    "name": "Diagnostics",
+    "desc": "State-of-the-art diagnostic equipment to find the problem the first time."
+   },
+   {
+    "name": "Towing",
+    "desc": "Towing service to the shop."
+   },
+   {
+    "name": "AMSOIL Products",
+    "desc": "Authorized AMSOIL retail store for high performance oils."
+   }
+  ],
+  "meta_description": ""
+ },
+ "score": 43.0,
+ "reasons": [
+  "Weebly",
+  "<font> tags",
+  "jQuery 1.x",
+  "pre-flexbox layout",
+  "no hero photo"
+ ],
+ "family": "bold",
+ "photos": [
+  "https://www.jerseyshoreautorepair.com/uploads/1/4/2/0/142069994/1663587735958_orig.jpg",
+  "https://www.jerseyshoreautorepair.com/uploads/1/4/2/0/142069994/20210629-140435_orig.jpg",
+  "https://www.jerseyshoreautorepair.com/uploads/1/4/2/0/142069994/njmp-timetrialsnationaltour-20220807-cm4-4938_orig.jpg"
+ ]
+}

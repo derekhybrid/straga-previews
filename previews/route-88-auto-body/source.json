@@ -1,0 +1,84 @@
+{
+ "content": {
+  "name": "Route 88 Auto Body",
+  "category": "Auto body shop",
+  "city": "Brick",
+  "state": "NJ",
+  "phone": "(732) 458-6300",
+  "address": "1700 Route 88 West, Brick, NJ 08724",
+  "url": "http://www.rt88autobody.com/",
+  "tagline": "Family-owned collision repair on Route 88 since 1998",
+  "about": "Route 88 Auto Body is a family-owned collision repair shop at 1700 Route 88 West in Brick, NJ, serving Monmouth and Ocean County drivers since 1998. The staff helps with insurance claim filing and rental arrangements and keeps you informed while the work is done. Many of their customers come back year after year.",
+  "hours": {
+   "monday": "7:30 AM-4 PM",
+   "tuesday": "7:30 AM-4 PM",
+   "wednesday": "7:30 AM-4 PM",
+   "thursday": "7:30 AM-4 PM",
+   "friday": "7:30 AM-4 PM",
+   "saturday": "By appointment",
+   "sunday": "Closed"
+  },
+  "photos": [
+   "https://www.rt88autobody.com/images/slide1.png",
+   "https://www.rt88autobody.com/images/rt88_pic_frontbuilding.png"
+  ],
+  "social": {},
+  "email": "RT88AUTOBODY@gmail.com",
+  "score": 44,
+  "reasons": [
+   "copyright says 2020",
+   "jQuery 1.x",
+   "no social links",
+   "pre-flexbox layout",
+   "tiny headings"
+  ],
+  "services": [
+   {
+    "name": "Collision Repair",
+    "desc": "Full-service body and collision repairs."
+   },
+   {
+    "name": "Frame & Unibody Repair",
+    "desc": "Straightening and structural repairs."
+   },
+   {
+    "name": "Computerized Color Matching",
+    "desc": "Paint matched to your vehicle's finish."
+   },
+   {
+    "name": "Paintless Dent Repair",
+    "desc": "Removing dings and dents without repainting."
+   },
+   {
+    "name": "Auto Glass",
+    "desc": "Windshield and glass replacement."
+   },
+   {
+    "name": "Collision-Related Mechanical",
+    "desc": "Mechanical repairs tied to an accident."
+   },
+   {
+    "name": "Claim & Rental Assistance",
+    "desc": "Help filing your claim and arranging a rental."
+   },
+   {
+    "name": "Towing",
+    "desc": "Towing to the shop after an accident."
+   }
+  ],
+  "meta_description": ""
+ },
+ "score": 44.0,
+ "reasons": [
+  "copyright says 2020",
+  "jQuery 1.x",
+  "no social links",
+  "pre-flexbox layout",
+  "tiny headings"
+ ],
+ "family": "bold",
+ "photos": [
+  "https://www.rt88autobody.com/images/slide1.png",
+  "https://www.rt88autobody.com/images/rt88_pic_frontbuilding.png"
+ ]
+}

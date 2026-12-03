@@ -1,0 +1,62 @@
+{
+ "content": {
+  "name": "Barnsboro Upholstery",
+  "category": "Upholstery shop",
+  "city": "Sewell",
+  "state": "NJ",
+  "phone": "(856) 468-1414",
+  "address": "659 Main St, Sewell, NJ 08080",
+  "url": "http://www.barnsboroupholstery.net/",
+  "tagline": "Furniture upholstery and repair on Main Street in Sewell",
+  "about": "Barnsboro Upholstery is an upholstery shop at 659 Main Street in the Barnsboro section of Sewell, NJ. The shop reupholsters and repairs furniture for homes in Gloucester County and the surrounding area. Stop in during business hours or call to talk through a project.",
+  "hours": {
+   "monday": "9:30 AM-2:30 PM",
+   "tuesday": "9:30 AM-2:30 PM",
+   "wednesday": "9:30 AM-2:30 PM",
+   "thursday": "9:30 AM-2:30 PM",
+   "friday": "9:30 AM-2:30 PM",
+   "saturday": "9:30 AM-1 PM",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "score": 100,
+  "reasons": [
+   "site is down (connection failed)"
+  ],
+  "services": [
+   {
+    "name": "Furniture Reupholstery",
+    "desc": "New fabric and padding for sofas, chairs and ottomans."
+   },
+   {
+    "name": "Cushion Replacement",
+    "desc": "New foam and cushion covers for worn seating."
+   },
+   {
+    "name": "Dining Chair Seats",
+    "desc": "Recovering dining and kitchen chair seats."
+   },
+   {
+    "name": "Antique & Heirloom Pieces",
+    "desc": "Careful work on older furniture."
+   },
+   {
+    "name": "Repairs",
+    "desc": "Frame, spring and fabric repairs."
+   },
+   {
+    "name": "Fabric Selection",
+    "desc": "Help choosing fabrics for a project."
+   }
+  ],
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "site is down (connection failed)"
+ ],
+ "family": "warm",
+ "photos": []
+}

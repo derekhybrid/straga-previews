@@ -1,0 +1,62 @@
+{
+ "content": {
+  "name": "Kenny Dean's LLC Import Service Center",
+  "category": "Auto repair shop",
+  "city": "Waretown",
+  "state": "NJ",
+  "phone": "(609) 660-0088",
+  "address": "305 US-9, Waretown, NJ 08758",
+  "url": "http://www.kennydeansllc.com/",
+  "tagline": "Import car service and repair on Route 9 in Waretown",
+  "about": "Kenny Dean's Import Service Center is an auto repair shop at 305 Route 9 in Waretown, NJ, specializing in import cars. The shop handles maintenance and repairs on foreign and domestic vehicles and is open Monday through Friday.",
+  "hours": {
+   "monday": "8 AM-5 PM",
+   "tuesday": "8 AM-5 PM",
+   "wednesday": "8 AM-5 PM",
+   "thursday": "8 AM-5 PM",
+   "friday": "8 AM-5 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "score": 100,
+  "reasons": [
+   "site is down (connection failed)"
+  ],
+  "services": [
+   {
+    "name": "Import Car Service",
+    "desc": "Maintenance and repair for Japanese and European makes."
+   },
+   {
+    "name": "General Auto Repair",
+    "desc": "Diagnosis and repair for cars and light trucks."
+   },
+   {
+    "name": "Maintenance",
+    "desc": "Oil changes, filters, fluids and scheduled service."
+   },
+   {
+    "name": "Brakes",
+    "desc": "Pads, rotors and brake system repairs."
+   },
+   {
+    "name": "Check Engine Diagnostics",
+    "desc": "Scans and testing to track down warning lights."
+   },
+   {
+    "name": "Steering & Suspension",
+    "desc": "Shocks, struts, tie rods and related repairs."
+   }
+  ],
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "site is down (connection failed)"
+ ],
+ "family": "bold",
+ "photos": []
+}
