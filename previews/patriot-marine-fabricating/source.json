@@ -7,8 +7,8 @@
   "phone": "(609) 693-5542",
   "address": "708 Old Shore Rd #4, Forked River, NJ 08731",
   "url": "http://www.patriotmarinefab.net/",
-  "tagline": "Marine welding and fabrication in Forked River",
-  "about": "Patriot Marine Fabricating is a welding and marine fabrication shop on Old Shore Road in Forked River, NJ. The shop does custom metal work and repairs for boats and marine equipment, and is open weekdays from 8 AM to 4 PM.",
+  "tagline": "Aluminum fuel tanks, marine welding and fabrication in Forked River",
+  "about": "Patriot Marine Fabricating is a welding and marine fabrication shop on Old Shore Road in Forked River, NJ. Their specialty is building aluminum fuel tanks for boats, and the shop also handles custom metal work and repairs for marine equipment. They are open weekdays from 8 AM to 4 PM.",
   "hours": {
    "monday": "8 AM-4 PM",
    "tuesday": "8 AM-4 PM",
@@ -19,13 +19,19 @@
    "sunday": "Closed"
   },
   "photos": [],
-  "social": {},
-  "email": "",
+  "social": {
+   "facebook": "https://www.facebook.com/patriotmarinefabricating"
+  },
+  "email": "patriotmarine@comcast.net",
   "score": 100,
   "reasons": [
    "site is down (connection failed)"
   ],
   "services": [
+   {
+    "name": "Aluminum Fuel Tanks",
+    "desc": "Custom-built aluminum fuel tanks, their specialty."
+   },
    {
     "name": "Marine Welding",
     "desc": "Aluminum and stainless welding for boats and marine hardware."
@@ -36,11 +42,7 @@
    },
    {
     "name": "Repairs",
-    "desc": "Repairs to damaged railings, frames, brackets and hardware."
-   },
-   {
-    "name": "Towers & Tops",
-    "desc": "Fabrication for towers, tops and arches."
+    "desc": "Repairs to damaged tanks, railings, frames and brackets."
    },
    {
     "name": "Estimates",

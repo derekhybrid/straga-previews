@@ -139,9 +139,9 @@
   "preview_url": "https://derekhybrid.github.io/straga-previews/previews/ship-shape-upholstery-and-canvas/",
   "date": "2026-12-02",
   "platform": "facebook",
-  "handle": "https://www.facebook.com/shipshapeuac/",
+  "handle": "https://www.facebook.com/shipshapeuac",
   "status": "sent",
-  "notes": "Yola free-site builder; document.write; almost no content (56 words); jQuery 1.x; pre-flexbox layout; no hero photo | 2026-12-01: not sent, built-in browser logged out of IG and FB | 2026-12-02: no email found; built-in browser logged out of IG and FB, no DM | Facebook DM sent 2026-12-02",
+  "notes": "Yola free-site builder; document.write; almost no content (56 words); jQuery 1.x; pre-flexbox layout; no hero photo | 2026-12-01: not sent, built-in browser logged out of IG and FB | 2026-12-02: no email found; built-in browser logged out of IG and FB, no DM | Facebook DM sent 2026-12-02 | 2026-12-04: no email found (site/FB contact info); FB page found",
   "fb": "https://www.facebook.com/shipshapeuac/"
  },
  {
@@ -255,9 +255,9 @@
   "date": "2026-12-02",
   "platform": "facebook",
   "handle": "https://www.facebook.com/100089393513643/",
-  "email": "",
+  "email": "EliteATBI@aol.com",
   "status": "sent",
-  "notes": "not mobile-responsive (no viewport meta); bgcolor; table layout; default system fonts; no social links; pre-flexbox layout; no hero photo | 2026-12-02: no email found; built-in browser logged out of IG and FB, no DM | Facebook DM sent 2026-12-02 (page: Elite Auto Body, Inc.)",
+  "notes": "not mobile-responsive (no viewport meta); bgcolor; table layout; default system fonts; no social links; pre-flexbox layout; no hero photo | 2026-12-02: no email found; built-in browser logged out of IG and FB, no DM | Facebook DM sent 2026-12-02 (page: Elite Auto Body, Inc.) | 2026-12-04: email on their own site (contact page)",
   "fb": "https://www.facebook.com/100089393513643/"
  },
  {
@@ -660,7 +660,7 @@
   "handle": "",
   "email": "SewingStore@aol.com",
   "status": "ready",
-  "notes": "score 85: not mobile-responsive (no viewport meta); Weebly; <font> tags; document.write; jQuery 1.x; default system fonts; no social links; pre-flexbox layout; tiny headings; no CSS motion at all"
+  "notes": "score 85: not mobile-responsive (no viewport meta); Weebly; <font> tags; document.write; jQuery 1.x; default system fonts; no social links; pre-flexbox layout; tiny headings; no CSS motion at all | 2026-12-04: email on their own site"
  },
  {
   "slug": "edwards-appliance-services",
@@ -676,7 +676,7 @@
   "handle": "",
   "email": "applianceguy614@aol.com",
   "status": "ready",
-  "notes": "score 64: not mobile-responsive (no viewport meta); almost no content (20 words); quirks mode; default system fonts; no social links; pre-flexbox layout; no CSS motion at all"
+  "notes": "score 64: not mobile-responsive (no viewport meta); almost no content (20 words); quirks mode; default system fonts; no social links; pre-flexbox layout; no CSS motion at all | 2026-12-04: email on their own site (contact page)"
  },
  {
   "slug": "jersey-auto-body",
@@ -690,9 +690,9 @@
   "date": "",
   "platform": "",
   "handle": "",
-  "email": "",
+  "email": "info@jerseyautobody.com",
   "status": "ready",
-  "notes": "site is down (connection failed)"
+  "notes": "site is down (connection failed) | 2026-12-04: email from FB page contact info (phone matches Maps)"
  },
  {
   "slug": "metal-creations",
@@ -708,7 +708,7 @@
   "handle": "",
   "email": "",
   "status": "ready",
-  "notes": "score 52: copyright says 2020; jQuery 1.x; default system fonts; pre-flexbox layout; no hero photo; tiny headings"
+  "notes": "score 52: copyright says 2020; jQuery 1.x; default system fonts; pre-flexbox layout; no hero photo; tiny headings | 2026-12-04: no email found (site/FB search/web search)"
  },
  {
   "slug": "patriot-marine-fabricating",
@@ -722,9 +722,9 @@
   "date": "",
   "platform": "",
   "handle": "",
-  "email": "",
+  "email": "patriotmarine@comcast.net",
   "status": "ready",
-  "notes": "site is down (connection failed)"
+  "notes": "site is down (connection failed) | 2026-12-04: email from FB page contact info (phone matches Maps)"
  },
  {
   "slug": "pete-clark-and-sons-auto-body",
@@ -740,7 +740,7 @@
   "handle": "",
   "email": "",
   "status": "ready",
-  "notes": "site is down (connection failed)"
+  "notes": "site is down (connection failed) | 2026-12-04: no email found (site/FB search/web search)"
  },
  {
   "slug": "pursels-appliance-services",
@@ -753,9 +753,9 @@
   "preview_url": "https://derekhybrid.github.io/straga-previews/previews/pursels-appliance-services/",
   "date": "",
   "platform": "",
-  "handle": "",
+  "handle": "https://www.facebook.com/PurselsApplianceService",
   "email": "",
   "status": "ready",
-  "notes": "score 38: not mobile-responsive (no viewport meta); pre-flexbox layout; no CSS motion at all"
+  "notes": "score 38: not mobile-responsive (no viewport meta); pre-flexbox layout; no CSS motion at all | 2026-12-04: no email found (site/FB contact info); FB page found"
  }
 ]

@@ -19,8 +19,10 @@
    "sunday": "Closed"
   },
   "photos": [],
-  "social": {},
-  "email": "",
+  "social": {
+   "facebook": "https://www.facebook.com/JerseyAutoBody"
+  },
+  "email": "info@jerseyautobody.com",
   "score": 100,
   "reasons": [
    "site is down (connection failed)"
