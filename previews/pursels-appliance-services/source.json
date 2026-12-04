@@ -1,0 +1,72 @@
+{
+ "content": {
+  "name": "Pursel's Appliance Services",
+  "category": "Appliance repair service",
+  "city": "Marmora",
+  "state": "NJ",
+  "phone": "(609) 390-1856",
+  "address": "9 Glory Rd, Marmora, NJ 08223",
+  "url": "http://www.purselappliance.com/",
+  "tagline": "Fast, friendly appliance repair in Cape May and Atlantic counties",
+  "about": "Pursel's Appliance Service has been owned and operated by Steve and Heidi Pursel since 1987. They repair the most popular appliance brands using factory-specified parts, and all of their work is guaranteed. Pursel's serves upper Cape May County and most of Atlantic County, from Ocean City to Ventnor and from Upper Township to Northfield.",
+  "hours": {
+   "monday": "8 AM-5 PM",
+   "tuesday": "8 AM-5 PM",
+   "wednesday": "8 AM-5 PM",
+   "thursday": "8 AM-5 PM",
+   "friday": "8 AM-5 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [
+   "https://www.purselappliance.com/images/van.jpg"
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/PurselsApplianceService/"
+  },
+  "email": "",
+  "score": 38,
+  "reasons": [
+   "not mobile-responsive (no viewport meta)",
+   "pre-flexbox layout",
+   "no CSS motion at all"
+  ],
+  "services": [
+   {
+    "name": "Refrigerator Repair",
+    "desc": "Diagnosis and repair for refrigerators and freezers."
+   },
+   {
+    "name": "Washer & Dryer Repair",
+    "desc": "Service for washers and dryers of the major brands."
+   },
+   {
+    "name": "Range & Oven Repair",
+    "desc": "Gas and electric ranges, ovens and cooktops."
+   },
+   {
+    "name": "Dishwasher Repair",
+    "desc": "Repairs for dishwashers that leak, won't drain or won't start."
+   },
+   {
+    "name": "Factory-Specified Parts",
+    "desc": "Only factory-specified parts, with all work guaranteed."
+   },
+   {
+    "name": "Service Calls",
+    "desc": "In-home service across upper Cape May County and most of Atlantic County."
+   }
+  ],
+  "meta_description": ""
+ },
+ "score": 38.0,
+ "reasons": [
+  "not mobile-responsive (no viewport meta)",
+  "pre-flexbox layout",
+  "no CSS motion at all"
+ ],
+ "family": "editorial",
+ "photos": [
+  "https://www.purselappliance.com/images/van.jpg"
+ ]
+}

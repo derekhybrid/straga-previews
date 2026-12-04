@@ -1,0 +1,74 @@
+{
+ "content": {
+  "name": "Edwards Appliance Services",
+  "category": "Appliance repair service",
+  "city": "Sewell",
+  "state": "NJ",
+  "phone": "(856) 218-1299",
+  "address": "36 Plumstead Rd, Sewell, NJ 08080",
+  "url": "http://www.edwapplianceservice.com/",
+  "tagline": "Factory-authorized appliance repair across South Jersey",
+  "about": "Edwards Appliance Services is an appliance repair company based in Sewell, NJ, serving towns across Gloucester, Camden and Burlington counties. They are factory authorized for brands including Bosch, Thermador, Sub-Zero, Wolf, Viking, Dacor, GE, LG, Frigidaire and Electrolux, and they service all makes and models beyond the manufacturer warranty. Service appointments run 8 AM to 3 PM, Monday through Saturday.",
+  "hours": {
+   "monday": "8 AM-3 PM",
+   "tuesday": "8 AM-3 PM",
+   "wednesday": "8 AM-3 PM",
+   "thursday": "8 AM-3 PM",
+   "friday": "8 AM-3 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "applianceguy614@aol.com",
+  "score": 64,
+  "reasons": [
+   "not mobile-responsive (no viewport meta)",
+   "almost no content (20 words)",
+   "quirks mode",
+   "default system fonts",
+   "no social links",
+   "pre-flexbox layout",
+   "no CSS motion at all"
+  ],
+  "services": [
+   {
+    "name": "Refrigerators & Freezers",
+    "desc": "Repairs for refrigerators, freezers, ice machines and wine coolers."
+   },
+   {
+    "name": "Washers & Dryers",
+    "desc": "Service for washers and dryers of all major brands."
+   },
+   {
+    "name": "Ranges, Ovens & Cooktops",
+    "desc": "Gas and electric ranges, ovens, cooktops, down drafts and warming drawers."
+   },
+   {
+    "name": "Dishwashers & Disposals",
+    "desc": "Dishwasher, disposal, trash compactor and instant-hot repair."
+   },
+   {
+    "name": "Microwaves & Hoods",
+    "desc": "Microwave ovens and ventilation hoods."
+   },
+   {
+    "name": "Factory Authorized",
+    "desc": "Authorized service for Bosch, Thermador, Sub-Zero, Wolf, Viking, Dacor and more."
+   }
+  ],
+  "meta_description": ""
+ },
+ "score": 64.0,
+ "reasons": [
+  "not mobile-responsive (no viewport meta)",
+  "almost no content (20 words)",
+  "quirks mode",
+  "default system fonts",
+  "no social links",
+  "pre-flexbox layout",
+  "no CSS motion at all"
+ ],
+ "family": "bold",
+ "photos": []
+}

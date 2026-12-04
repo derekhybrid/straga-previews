@@ -1,53 +1,14 @@
 {
  "content": {
-  "score": 55,
-  "reasons": [
-   "Yola free-site builder",
-   "document.write",
-   "almost no content (56 words)",
-   "jQuery 1.x",
-   "pre-flexbox layout",
-   "no hero photo"
-  ],
   "name": "Ship Shape Upholstery and Canvas",
-  "category": "Marine upholstery and canvas",
+  "category": "Boat accessories supplier",
   "city": "Barnegat",
   "state": "NJ",
   "phone": "(609) 203-4883",
   "address": "9 Cedar St, Barnegat, NJ 08005",
-  "url": "https://www.shipshapeuac.com/",
-  "tagline": "Sew on and sew forth \u2014 full upholstery and canvas services",
-  "about": "Ship Shape Upholstery and Canvas, LLC provides full upholstery and canvas services from its shop on Cedar Street in Barnegat, NJ. They make enclosures, bimini tops, console covers, seat covers, windshield covers and sail covers, and repair clear vinyl, vinyl, covers, snaps and zippers. Free estimates.",
-  "services": [
-   {
-    "name": "Enclosures",
-    "desc": "Custom boat enclosures."
-   },
-   {
-    "name": "Bimini Tops",
-    "desc": "New tops and replacement canvas."
-   },
-   {
-    "name": "Center Console Covers",
-    "desc": "Fitted covers for center consoles."
-   },
-   {
-    "name": "Seat Covers",
-    "desc": "Seat covers and upholstery."
-   },
-   {
-    "name": "Windshield & Sail Covers",
-    "desc": "Windshield covers and sail covers."
-   },
-   {
-    "name": "Repairs",
-    "desc": "Clear vinyl, vinyl, covers, snaps and zippers."
-   },
-   {
-    "name": "Full Upholstery Services",
-    "desc": "Endless options \u2014 ask about your project."
-   }
-  ],
+  "url": "http://www.shipshapeuac.com/",
+  "tagline": "Marine canvas and upholstery in Barnegat",
+  "about": "Ship Shape Upholstery and Canvas is a marine canvas and upholstery shop in Barnegat, NJ. They make enclosures, bimini tops, console and seat covers and full boat upholstery, and they repair clear vinyl, covers, snaps and zippers. Estimates are free.",
   "hours": {
    "monday": "11 AM-4 PM",
    "tuesday": "11 AM-4 PM",
@@ -58,20 +19,58 @@
    "sunday": "Closed"
   },
   "photos": [
+   "https://www.shipshapeuac.com/resources/IMG_2547.JPG",
    "https://www.shipshapeuac.com/resources/IMG_4777.JPG",
    "https://www.shipshapeuac.com/resources/IMG_2541.JPG",
-   "https://www.shipshapeuac.com/resources/IMG_2547.JPG",
    "https://www.shipshapeuac.com/resources/IMG_0558.jpg",
-   "https://www.shipshapeuac.com/resources/IMG_2379.JPG",
-   "https://www.shipshapeuac.com/resources/IMG_2174.JPG"
+   "https://www.shipshapeuac.com/resources/IMG_2379.JPG"
   ],
   "social": {},
   "email": "",
+  "score": 55,
+  "reasons": [
+   "Yola builder",
+   "document.write",
+   "almost no content (56 words)",
+   "jQuery 1.x",
+   "pre-flexbox layout",
+   "no hero photo"
+  ],
+  "services": [
+   {
+    "name": "Enclosures",
+    "desc": "Custom boat enclosures made to fit your vessel."
+   },
+   {
+    "name": "Bimini Tops",
+    "desc": "Bimini tops for shade on the water."
+   },
+   {
+    "name": "Console & Seat Covers",
+    "desc": "Center console covers, seat covers and windshield covers."
+   },
+   {
+    "name": "Sail Covers",
+    "desc": "Fitted covers that protect your sails."
+   },
+   {
+    "name": "Full Upholstery",
+    "desc": "Complete marine upholstery, inside and out."
+   },
+   {
+    "name": "Repairs",
+    "desc": "Repairs on clear vinyl, vinyl, covers, snaps and zippers."
+   },
+   {
+    "name": "Free Estimates",
+    "desc": "Get a quote before any work begins."
+   }
+  ],
   "meta_description": ""
  },
  "score": 55.0,
  "reasons": [
-  "Yola free-site builder",
+  "Yola builder",
   "document.write",
   "almost no content (56 words)",
   "jQuery 1.x",
@@ -80,11 +79,10 @@
  ],
  "family": "warm",
  "photos": [
+  "https://www.shipshapeuac.com/resources/IMG_2547.JPG",
   "https://www.shipshapeuac.com/resources/IMG_4777.JPG",
   "https://www.shipshapeuac.com/resources/IMG_2541.JPG",
-  "https://www.shipshapeuac.com/resources/IMG_2547.JPG",
   "https://www.shipshapeuac.com/resources/IMG_0558.jpg",
-  "https://www.shipshapeuac.com/resources/IMG_2379.JPG",
-  "https://www.shipshapeuac.com/resources/IMG_2174.JPG"
+  "https://www.shipshapeuac.com/resources/IMG_2379.JPG"
  ]
 }

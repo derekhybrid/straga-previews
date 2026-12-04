@@ -1,0 +1,58 @@
+{
+ "content": {
+  "name": "Pete Clark And Sons Auto Body",
+  "category": "Auto body shop",
+  "city": "Glassboro",
+  "state": "NJ",
+  "phone": "(856) 881-2233",
+  "address": "491 High St E, Glassboro, NJ 08028",
+  "url": "http://www.peteclarksautobody.com/",
+  "tagline": "Auto body repair on High Street in Glassboro",
+  "about": "Pete Clark And Sons Auto Body is an auto body shop on High Street East in Glassboro, NJ. The shop handles collision repair, dent and paint work for cars and trucks, and is open weekdays from 8 AM to 5 PM.",
+  "hours": {
+   "monday": "8 AM-5 PM",
+   "tuesday": "8 AM-5 PM",
+   "wednesday": "8 AM-5 PM",
+   "thursday": "8 AM-5 PM",
+   "friday": "8 AM-5 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "score": 100,
+  "reasons": [
+   "site is down (connection failed)"
+  ],
+  "services": [
+   {
+    "name": "Collision Repair",
+    "desc": "Body and frame repair after an accident."
+   },
+   {
+    "name": "Dent Repair",
+    "desc": "Dents, dings and panel damage made right."
+   },
+   {
+    "name": "Paint & Refinishing",
+    "desc": "Color-matched paint and refinishing."
+   },
+   {
+    "name": "Insurance Claims",
+    "desc": "Help working through your insurance claim."
+   },
+   {
+    "name": "Estimates",
+    "desc": "Stop in for a repair estimate."
+   }
+  ],
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "site is down (connection failed)"
+ ],
+ "family": "bold",
+ "photos": []
+}

@@ -1,15 +1,5 @@
 {
  "content": {
-  "score": 66,
-  "reasons": [
-   "not mobile-responsive (no viewport meta)",
-   "bgcolor",
-   "table layout",
-   "default system fonts",
-   "no social links",
-   "pre-flexbox layout",
-   "no hero photo"
-  ],
   "name": "Elite Complete Auto Care",
   "category": "Auto repair shop",
   "city": "Egg Harbor Township",
@@ -17,34 +7,8 @@
   "phone": "(609) 927-8100",
   "address": "1700 Somers Point Rd, Egg Harbor Township, NJ 08234",
   "url": "http://www.eliteautobodyinc.com/",
-  "tagline": "Auto body and mechanical repair under one roof in Egg Harbor Township",
-  "about": "Elite Complete Auto Care is a family-owned auto body and mechanical repair shop on Somers Point Road in Egg Harbor Township, NJ. It is a licensed, full-service Class A New Jersey body shop that handles all phases of collision work and painting, along with mechanical repairs for foreign and domestic vehicles. The shop specializes in Mercedes-Benz but works on all makes, works with insurance companies, and backs its body work with a warranty for as long as you own the car.",
-  "services": [
-   {
-    "name": "Collision Repair",
-    "desc": "All phases of body and collision work at a licensed Class A shop."
-   },
-   {
-    "name": "Auto Painting",
-    "desc": "Refinishing and paint work to erase body damage."
-   },
-   {
-    "name": "Mechanical Repair",
-    "desc": "Repairs that keep foreign and domestic vehicles running right."
-   },
-   {
-    "name": "Mercedes-Benz Service",
-    "desc": "Specialists in Mercedes-Benz, with all makes welcome."
-   },
-   {
-    "name": "Insurance Claims",
-    "desc": "Works with all insurance companies on your repair."
-   },
-   {
-    "name": "Lifetime Body Work Warranty",
-    "desc": "Body work covered for as long as you own the car."
-   }
-  ],
+  "tagline": "Auto body and mechanical repair in Egg Harbor Township",
+  "about": "Elite Complete Auto Care is a family-owned auto body and mechanical repair shop on Somers Point Road in Egg Harbor Township. The shop is a licensed Class A New Jersey body shop that handles every phase of collision and body repair, and it also does mechanical work. They specialize in Mercedes-Benz but work on all makes, foreign and domestic, for customers across Atlantic, Ocean, Burlington and Cape May counties.",
   "hours": {
    "monday": "8 AM-4:30 PM",
    "tuesday": "8 AM-4:30 PM",
@@ -57,6 +21,42 @@
   "photos": [],
   "social": {},
   "email": "",
+  "score": 66,
+  "reasons": [
+   "not mobile-responsive (no viewport meta)",
+   "bgcolor",
+   "table layout",
+   "default system fonts",
+   "no social links",
+   "pre-flexbox layout",
+   "no hero photo"
+  ],
+  "services": [
+   {
+    "name": "Collision Repair",
+    "desc": "Full collision and body repair as a licensed Class A NJ body shop."
+   },
+   {
+    "name": "Auto Painting",
+    "desc": "Paint and refinishing to erase damage to your car's body."
+   },
+   {
+    "name": "Mechanical Repair",
+    "desc": "Mechanical repairs that keep your car running right."
+   },
+   {
+    "name": "Mercedes-Benz Service",
+    "desc": "Mercedes-Benz specialists who also work on all other makes."
+   },
+   {
+    "name": "Foreign & Domestic",
+    "desc": "Service for foreign and domestic cars and trucks."
+   },
+   {
+    "name": "Estimates",
+    "desc": "Bring your vehicle in and get a quote before any work starts."
+   }
+  ],
   "meta_description": ""
  },
  "score": 66.0,

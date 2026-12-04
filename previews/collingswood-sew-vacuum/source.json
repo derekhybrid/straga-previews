@@ -1,0 +1,80 @@
+{
+ "content": {
+  "name": "Collingswood Sew & Vacuum",
+  "category": "Vacuum cleaner store",
+  "city": "Collingswood",
+  "state": "NJ",
+  "phone": "(856) 858-6514",
+  "address": "699 Haddon Ave, Collingswood, NJ 08108",
+  "url": "http://www.njsewvac.com/",
+  "tagline": "Authorized sewing machine and vacuum center in historic Collingswood",
+  "about": "Collingswood Sew & Vacuum is an authorized sewing machine and vacuum center on Haddon Avenue in historic Collingswood, NJ, a few minutes from Philadelphia. The store sells and services sewing machines, sergers and embroidery machines from brands like BabyLock, Janome, Elna, Brother, Husqvarna Viking, Pfaff and Singer, along with Miele and Riccar vacuums and Horn and Koala sewing cabinets.",
+  "hours": {
+   "monday": "10 AM-5 PM",
+   "tuesday": "Closed",
+   "wednesday": "10 AM-5 PM",
+   "thursday": "10 AM-5 PM",
+   "friday": "10 AM-5 PM",
+   "saturday": "10 AM-2 PM",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "SewingStore@aol.com",
+  "score": 85,
+  "reasons": [
+   "not mobile-responsive (no viewport meta)",
+   "Weebly",
+   "<font> tags",
+   "document.write",
+   "jQuery 1.x",
+   "default system fonts",
+   "no social links",
+   "pre-flexbox layout",
+   "tiny headings",
+   "no CSS motion at all"
+  ],
+  "services": [
+   {
+    "name": "Sewing Machines",
+    "desc": "BabyLock, Janome, Elna, Brother, Husqvarna Viking, Pfaff and Singer."
+   },
+   {
+    "name": "Sergers & Embroidery",
+    "desc": "Overlock, serger and embroidery machines."
+   },
+   {
+    "name": "Vacuums",
+    "desc": "Miele and Riccar vacuums, bagged and bagless."
+   },
+   {
+    "name": "Sewing Machine Repair",
+    "desc": "Repairs and tune-ups for most makes and models."
+   },
+   {
+    "name": "Vacuum Repair",
+    "desc": "Repairs for upright, canister and central vacuums."
+   },
+   {
+    "name": "Sewing Cabinets",
+    "desc": "Horn and Koala sewing cabinets and furniture."
+   }
+  ],
+  "meta_description": ""
+ },
+ "score": 85.0,
+ "reasons": [
+  "not mobile-responsive (no viewport meta)",
+  "Weebly",
+  "<font> tags",
+  "document.write",
+  "jQuery 1.x",
+  "default system fonts",
+  "no social links",
+  "pre-flexbox layout",
+  "tiny headings",
+  "no CSS motion at all"
+ ],
+ "family": "fresh",
+ "photos": []
+}

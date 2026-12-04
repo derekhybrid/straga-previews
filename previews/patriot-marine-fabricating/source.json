@@ -1,0 +1,58 @@
+{
+ "content": {
+  "name": "Patriot Marine Fabricating",
+  "category": "Welder",
+  "city": "Forked River",
+  "state": "NJ",
+  "phone": "(609) 693-5542",
+  "address": "708 Old Shore Rd #4, Forked River, NJ 08731",
+  "url": "http://www.patriotmarinefab.net/",
+  "tagline": "Marine welding and fabrication in Forked River",
+  "about": "Patriot Marine Fabricating is a welding and marine fabrication shop on Old Shore Road in Forked River, NJ. The shop does custom metal work and repairs for boats and marine equipment, and is open weekdays from 8 AM to 4 PM.",
+  "hours": {
+   "monday": "8 AM-4 PM",
+   "tuesday": "8 AM-4 PM",
+   "wednesday": "8 AM-4 PM",
+   "thursday": "8 AM-4 PM",
+   "friday": "8 AM-4 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "score": 100,
+  "reasons": [
+   "site is down (connection failed)"
+  ],
+  "services": [
+   {
+    "name": "Marine Welding",
+    "desc": "Aluminum and stainless welding for boats and marine hardware."
+   },
+   {
+    "name": "Custom Fabrication",
+    "desc": "Custom metal parts and fittings built to fit your boat."
+   },
+   {
+    "name": "Repairs",
+    "desc": "Repairs to damaged railings, frames, brackets and hardware."
+   },
+   {
+    "name": "Towers & Tops",
+    "desc": "Fabrication for towers, tops and arches."
+   },
+   {
+    "name": "Estimates",
+    "desc": "Bring your project in or call for a quote."
+   }
+  ],
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "site is down (connection failed)"
+ ],
+ "family": "bold",
+ "photos": []
+}

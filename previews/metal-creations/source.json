@@ -1,0 +1,86 @@
+{
+ "content": {
+  "name": "Metal Creations",
+  "category": "Metal fabricator",
+  "city": "Lakewood",
+  "state": "NJ",
+  "phone": "(732) 905-9270",
+  "address": "500 James St #3, Lakewood, NJ 08701",
+  "url": "http://www.boattowers.com/",
+  "tagline": "Custom boat towers, T-tops, arches and marine canvas",
+  "about": "Metal Creations is a full-service marine fabrication shop in Lakewood, NJ. For nearly three decades they have designed and built custom boat towers, radar arches, T-tops, hard tops, bimini tops, rod holders and accessories, each one handcrafted to the specifications of your boat. They also sew canvas covers and enclosures and handle welding and repairs, using marine-grade materials throughout.",
+  "hours": {
+   "monday": "9 AM-5 PM",
+   "tuesday": "9 AM-5 PM",
+   "wednesday": "9 AM-5 PM",
+   "thursday": "9 AM-5 PM",
+   "friday": "9 AM-5 PM",
+   "saturday": "9 AM-5 PM",
+   "sunday": "Closed"
+  },
+  "photos": [
+   "https://boattowers.com/images/basicarch.jpg",
+   "https://boattowers.com/images/ttop_hcover.jpg",
+   "https://boattowers.com/images/PowderCoatedArch.jpg",
+   "https://boattowers.com/images/Enclosure.jpg"
+  ],
+  "social": {},
+  "email": "",
+  "score": 52,
+  "reasons": [
+   "copyright says 2020",
+   "jQuery 1.x",
+   "default system fonts",
+   "pre-flexbox layout",
+   "no hero photo",
+   "tiny headings"
+  ],
+  "services": [
+   {
+    "name": "Boat Towers",
+    "desc": "Tuna towers and half towers built to your boat."
+   },
+   {
+    "name": "Radar Arches",
+    "desc": "Custom radar arches, including powder-coated finishes."
+   },
+   {
+    "name": "T-Tops & Hard Tops",
+    "desc": "T-tops, fiberglass hard tops and shade covers."
+   },
+   {
+    "name": "Bimini Tops",
+    "desc": "Custom and foldable bimini tops."
+   },
+   {
+    "name": "Canvas & Enclosures",
+    "desc": "Marine canvas covers and enclosures sewn in-house."
+   },
+   {
+    "name": "Rod Holders & Accessories",
+    "desc": "Rocket launchers, leaning posts, outriggers, rod riggers and instrument boxes."
+   },
+   {
+    "name": "Welding & Repairs",
+    "desc": "Welding and repair work on existing towers and tops."
+   }
+  ],
+  "meta_description": ""
+ },
+ "score": 52.0,
+ "reasons": [
+  "copyright says 2020",
+  "jQuery 1.x",
+  "default system fonts",
+  "pre-flexbox layout",
+  "no hero photo",
+  "tiny headings"
+ ],
+ "family": "bold",
+ "photos": [
+  "https://boattowers.com/images/basicarch.jpg",
+  "https://boattowers.com/images/ttop_hcover.jpg",
+  "https://boattowers.com/images/PowderCoatedArch.jpg",
+  "https://boattowers.com/images/Enclosure.jpg"
+ ]
+}

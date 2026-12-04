@@ -1,0 +1,58 @@
+{
+ "content": {
+  "name": "Jersey Auto Body",
+  "category": "Auto body shop",
+  "city": "Sicklerville",
+  "state": "NJ",
+  "phone": "(856) 783-1540",
+  "address": "1901 New Brooklyn Erial Rd, Sicklerville, NJ 08081",
+  "url": "http://www.jerseyautobody.com/",
+  "tagline": "Auto body and collision repair in Sicklerville",
+  "about": "Jersey Auto Body is an auto body shop on New Brooklyn Erial Road in Sicklerville, NJ. The shop does collision repair, dent repair and paint work for cars, trucks and SUVs, and is open Monday through Friday.",
+  "hours": {
+   "monday": "8 AM-5 PM",
+   "tuesday": "8 AM-5 PM",
+   "wednesday": "8 AM-5 PM",
+   "thursday": "8 AM-4 PM",
+   "friday": "8 AM-5 PM",
+   "saturday": "Closed",
+   "sunday": "Closed"
+  },
+  "photos": [],
+  "social": {},
+  "email": "",
+  "score": 100,
+  "reasons": [
+   "site is down (connection failed)"
+  ],
+  "services": [
+   {
+    "name": "Collision Repair",
+    "desc": "Body and frame repair after an accident."
+   },
+   {
+    "name": "Dent Repair",
+    "desc": "Dents, dings and panel damage made right."
+   },
+   {
+    "name": "Paint & Refinishing",
+    "desc": "Color-matched paint and refinishing."
+   },
+   {
+    "name": "Insurance Claims",
+    "desc": "Help working through your insurance claim."
+   },
+   {
+    "name": "Estimates",
+    "desc": "Stop in for a repair estimate."
+   }
+  ],
+  "meta_description": ""
+ },
+ "score": 100.0,
+ "reasons": [
+  "site is down (connection failed)"
+ ],
+ "family": "bold",
+ "photos": []
+}
