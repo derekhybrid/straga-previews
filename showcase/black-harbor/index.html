@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Black Harbor Tattoo — Custom work, by appointment</title>
+<meta name="description" content="Concept site: a tattoo studio whose homepage is a live pool of ink you can push around.">
+<meta name="theme-color" content="#ebe4d4">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Archivo+Narrow:wght@400;500;700&family=Archivo:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../_lib/core.css">
+<style>
+:root{--bg:#0c0b0a;--fg:#ebe4d4;--mut:rgba(235,228,212,.6);--line:rgba(235,228,212,.16);--acc:#c8281e;--acc2:#1a1816;--fd:"Pirata One","Times New Roman",serif;--fb:"Archivo",system-ui,sans-serif;--fm:"Archivo Narrow",system-ui,sans-serif}
+.d1,.d2,.d3{font-weight:400;letter-spacing:0;line-height:.92}
+.d2{font-size:clamp(44px,8vw,132px)}
+em{font-style:normal;color:var(--acc)}
+.eyebrow,.cap{font-family:var(--fm);font-weight:700}
+.pre{background:#ebe4d4;color:#0c0b0a}.pre .pre-bar i{background:#c8281e}
+.hero{height:100vh;height:100svh;min-height:600px;position:relative;overflow:hidden;background:#ebe4d4;touch-action:pan-y}
+#ink{position:absolute;inset:0;width:100%;height:100%}
+.hero .in{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;mix-blend-mode:difference;color:#fff;pointer-events:none;padding:0 var(--pad)}
+.hero h1{font-family:var(--fd);font-weight:400;font-size:clamp(84px,19vw,330px);line-height:.78;letter-spacing:-.01em}
+.hero h1 span{display:block}
+.hero .tag{font:700 clamp(11px,1.1vw,14px)/1 var(--fm);letter-spacing:.34em;text-transform:uppercase;margin-top:34px}
+.hero .cnr{position:absolute;bottom:28px;font:700 11px/1.5 var(--fm);letter-spacing:.24em;text-transform:uppercase;mix-blend-mode:difference;color:#fff;pointer-events:none}
+.hero .cnr.l{left:var(--pad)}.hero .cnr.r{right:var(--pad);text-align:right}
+.inks{position:absolute;right:var(--pad);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:12px;z-index:3}
+.inks button{width:30px;height:30px;border-radius:50%;border:2px solid rgba(255,255,255,.9);box-shadow:0 0 0 1px rgba(0,0,0,.6);cursor:pointer;transition:transform .3s var(--ease)}
+.inks button.on{transform:scale(1.3)}
+.sec .big{font-family:var(--fd);font-size:clamp(34px,5vw,84px);line-height:1;max-width:17em}
+.artists{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:60px}
+.artist .ph{aspect-ratio:3/4;border-radius:2px;filter:grayscale(1) contrast(1.15);transition:filter .6s}
+.artist:hover .ph{filter:grayscale(0) contrast(1.05)}
+.artist h3{font-family:var(--fd);font-size:44px;font-weight:400;margin-top:16px;line-height:1}
+.artist p{font:500 13px/1.5 var(--fm);letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+.artist .bk{color:var(--acc)}
+@media(max-width:820px){.artists{grid-template-columns:1fr}.artist .ph{aspect-ratio:4/5}}
+[data-hscroll]{padding-block:12vh;min-height:100vh;display:flex;flex-direction:column;justify-content:center;background:#ebe4d4;color:#0c0b0a;--fg:#0c0b0a;--mut:rgba(12,11,10,.6);--line:rgba(12,11,10,.2)}
+.hs-head{padding:0 var(--pad) 40px;display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.flash{width:min(68vw,380px);flex:none;background:#fff;padding:12px 12px 16px;box-shadow:0 20px 50px rgba(0,0,0,.18);transform:rotate(var(--rot,0deg))}
+.flash:nth-child(odd){--rot:-2.2deg;margin-top:5vh}.flash:nth-child(even){--rot:1.8deg}.flash:nth-child(3n){--rot:3deg;margin-top:9vh}
+.flash .ph{aspect-ratio:4/5;border-radius:0;filter:grayscale(1) contrast(1.2)}
+.flash b{display:flex;justify-content:space-between;font:700 12px/1 var(--fm);letter-spacing:.16em;text-transform:uppercase;margin-top:14px}
+.flash b i{font-style:normal;color:#c8281e}
+.mq{font-family:var(--fd);font-size:clamp(56px,10vw,170px);--dur:34s;padding-block:10px;line-height:1.1}
+.mq b{font-weight:400;color:var(--acc);padding-inline:.2em}
+.mq.out{color:transparent;-webkit-text-stroke:1px var(--fg);--dur:44s}
+.book{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);margin-top:60px}
+.book>div{padding:30px 26px 30px 0;border-right:1px solid var(--line)}
+.book>div+div{padding-left:26px}.book>div:last-child{border:0}
+.book .n{font-family:var(--fd);font-size:90px;line-height:.8;color:var(--acc)}
+.book h4{font:700 18px/1.2 var(--fm);letter-spacing:.14em;text-transform:uppercase;margin:22px 0 10px}
+.book p{color:var(--mut);font-size:15px}
+@media(max-width:820px){.book{grid-template-columns:1fr}.book>div{border-right:0;border-bottom:1px solid var(--line);padding:26px 0!important}}
+.rules{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.rules span{border:1px solid var(--line);border-radius:99px;padding:10px 18px;font:500 13px/1 var(--fm);letter-spacing:.12em;text-transform:uppercase}
+.cta{text-align:center;padding-block:20vh;background:#c8281e;color:#0c0b0a;--fg:#0c0b0a}
+.cta .d1{font-size:clamp(70px,17vw,300px);line-height:.8}
+.cta .btn{background:#0c0b0a;color:#ebe4d4;border-color:#0c0b0a}
+.foot .mega{font-weight:400;letter-spacing:0;font-size:clamp(44px,14.5vw,300px)}
+@media(max-width:820px){.inks{top:auto;bottom:84px;right:50%;transform:translateX(50%);flex-direction:row}}
+</style>
+</head>
+<body>
+<nav class="nav"><a class="logo" href="#top">Black Harbor</a><div class="links"><a href="#artists">Artists</a><a href="#flash">Flash</a><a href="#booking">Booking</a><a class="keep" href="#contact">Book a session</a></div></nav>
+<main id="top">
+<section class="hero" id="hero">
+  <canvas id="ink"></canvas>
+  <div class="in"><h1><span>Black</span><span>Harbor</span></h1><p class="tag">Tattoo · Custom work · By appointment</p></div>
+  <div class="inks" id="inks"><button data-c="black" class="on" style="background:#0c0b0a" aria-label="Black ink"></button><button data-c="red" style="background:#c8281e" aria-label="Red ink"></button><button data-c="blue" style="background:#1d3f8f" aria-label="Blue ink"></button></div>
+  <span class="cnr l">Est. 2009<br>Millville, New Jersey</span><span class="cnr r">Drag to<br>push the ink</span>
+</section>
+
+<section class="sec wrap">
+  <span class="eyebrow" data-reveal>The shop</span>
+  <p class="big" data-split style="margin-top:26px">Three artists. One chair each. <em>No walk-ins, no rush, no copy-paste.</em> You bring the idea — we draw it until it's yours.</p>
+  <div class="stats" style="margin-top:70px" data-reveal>
+    <div><b data-count="17">0</b><span>Years open</span></div>
+    <div><b data-count="12400" data-suf="+">0</b><span>Pieces healed</span></div>
+    <div><b data-count="6" data-suf=" wk">0</b><span>Current wait</span></div>
+    <div><b data-count="100" data-suf="%">0</b><span>Single-use needles</span></div>
+  </div>
+</section>
+
+<div class="mq"><span>Traditional <b>✦</b> Blackwork <b>✦</b> Fine line <b>✦</b> Japanese <b>✦</b> Script <b>✦</b>&nbsp;</span></div>
+<div class="mq out" data-rev><span>Cover-ups <b>✦</b> Neo-trad <b>✦</b> Realism <b>✦</b> Lettering <b>✦</b> Flash days <b>✦</b>&nbsp;</span></div>
+
+<section class="sec wrap" id="artists">
+  <div class="grid2"><h2 class="d2" data-split>Resident <em>artists</em></h2><p class="lead" data-reveal>Every artist here books their own calendar and draws every piece from scratch. Hover to see it in color.</p></div>
+  <div class="artists" data-stagger>
+    <div class="artist" data-reveal><figure class="ph" data-clip data-src="1568515045052-f9a854d70bfd" data-cursor="Book"></figure><h3>Mara Voss</h3><p>Blackwork · Botanical — <span class="bk">books open</span></p></div>
+    <div class="artist" data-reveal><figure class="ph" data-clip data-src="1775135981378-4e7c1767436d" data-cursor="Book"></figure><h3>Dez Okafor</h3><p>American traditional — <span class="bk">2 spots left</span></p></div>
+    <div class="artist" data-reveal><figure class="ph" data-clip data-src="1564426622559-5af68da63b96" data-cursor="Book"></figure><h3>Juno Reyes</h3><p>Fine line · Script — waitlist</p></div>
+  </div>
+</section>
+
+<section id="flash" data-hscroll>
+  <div class="hs-head"><h2 class="d2" data-split>Off the <em>wall</em></h2><p class="mut" data-reveal style="max-width:24em">This month's flash. Tattooed once, then it comes down for good.</p></div>
+  <div class="track">
+    <div class="flash"><figure class="ph" data-src="1769485016772-c5a4234a6be3"></figure><b>Sheet 01 <i>$180</i></b></div>
+    <div class="flash"><figure class="ph" data-src="1552627019-947c3789ffb5"></figure><b>Sheet 02 <i>$220</i></b></div>
+    <div class="flash"><figure class="ph" data-src="1565058379802-bbe93b2f703a"></figure><b>Sheet 03 <i>Claimed</i></b></div>
+    <div class="flash"><figure class="ph" data-src="1542727365-19732a80dcfd"></figure><b>Sheet 04 <i>$260</i></b></div>
+    <div class="flash"><figure class="ph" data-src="1759247943688-5d47a84dd615"></figure><b>Sheet 05 <i>$200</i></b></div>
+    <div class="flash"><figure class="ph" data-src="1543244128-30d70d41e2a9"></figure><b>Sheet 06 <i>$340</i></b></div>
+    <div class="flash"><figure class="ph" data-src="1610942933193-8fafd0973f6d"></figure><b>Sheet 07 <i>Claimed</i></b></div>
+    <div class="flash"><figure class="ph" data-src="1769605767701-6e5a680ef685"></figure><b>Sheet 08 <i>$240</i></b></div>
+  </div>
+</section>
+
+<section class="sec wrap" id="booking">
+  <span class="eyebrow" data-reveal>How booking works</span>
+  <h2 class="d2" data-split style="margin-top:22px">Think it over. <em>Then commit.</em></h2>
+  <div class="book" data-stagger>
+    <div data-reveal><div class="n">1</div><h4>Send the idea</h4><p>Placement, size, references. A sentence is fine. A mood board is better.</p></div>
+    <div data-reveal><div class="n">2</div><h4>Sit down with us</h4><p>Free 20-minute consult. We sketch, you react, we lock a date with a $100 deposit.</p></div>
+    <div data-reveal><div class="n">3</div><h4>Get tattooed</h4><p>Private room, your playlist, zero attitude. Aftercare kit goes home with you.</p></div>
+  </div>
+  <div class="rules" data-reveal><span>18+ with ID</span><span>Vegan inks</span><span>Free touch-ups</span><span>Hospital-grade sterile</span><span>Cash or card</span></div>
+</section>
+
+<section class="cta" id="contact"><div class="wrap">
+  <span class="eyebrow" data-reveal style="color:#0c0b0a">Books open for February</span>
+  <h2 class="d1" data-split="chars" style="margin:26px 0 44px">Get inked</h2>
+  <a class="btn" href="tel:+16095550143" data-magnetic>(609) 555-0143 <span class="arr">→</span></a>
+</div></section>
+<footer class="foot">
+  <div class="cols"><div><h4>Shop</h4><p>41 N High St<br>Millville, NJ 08332</p></div><div><h4>Hours</h4><p>Tue–Sat · 12–9p<br>By appointment only</p></div><div><h4>Find us</h4><a href="#">ink@blackharbor.example</a><a href="#">Instagram</a></div></div>
+  <div class="mega">Black Harbor</div>
+  <div class="fine"><span>© 2026 Black Harbor Tattoo — a concept site, not a real business.</span><span>Design &amp; build: Straga Marketing</span></div>
+</footer>
+</main>
+<script src="../_lib/gsap.min.js"></script><script src="../_lib/ScrollTrigger.min.js"></script><script src="../_lib/lenis.min.js"></script>
+<script type="module">
+import {boot,isMobile,$,$$} from '../_lib/core.js';
+boot({name:'Black Harbor'});
+const cv=$('#ink'),hero=$('#hero');
+const gl=cv.getContext('webgl2',{alpha:false,antialias:false,powerPreference:'high-performance'});
+const ok=gl&&gl.getExtension('EXT_color_buffer_float');
+if(!ok){cv.style.display='none';hero.style.background='radial-gradient(ellipse at 30% 60%,#0c0b0a 0 28%,transparent 60%),radial-gradient(ellipse at 75% 35%,#c8281e 0 14%,transparent 40%),#ebe4d4';}
+else{
+gl.getExtension('OES_texture_float_linear');
+const VS=`#version 300 es
+in vec2 p;out vec2 v;void main(){v=p*.5+.5;gl_Position=vec4(p,0.,1.);}`;
+const H=`#version 300 es
+precision highp float;precision highp sampler2D;in vec2 v;out vec4 o;`;
+function prog(fs){const mk=(t,s)=>{const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(x));return x;};const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,VS));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,H+fs));gl.bindAttribLocation(pr,0,'p');gl.linkProgram(pr);const u={};const n=gl.getProgramParameter(pr,gl.ACTIVE_UNIFORMS);for(let i=0;i<n;i++){const a=gl.getActiveUniform(pr,i);u[a.name]=gl.getUniformLocation(pr,a.name);}return{pr,u};}
+const P={
+ adv:prog(`uniform sampler2D uV,uS;uniform float dt,diss,asp;void main(){vec2 c=v-dt*texture(uV,v).xy*vec2(1./asp,1.);o=diss*texture(uS,c);}`),
+ splat:prog(`uniform sampler2D uS;uniform vec3 col;uniform vec2 pt;uniform float r,asp;void main(){vec2 d=(v-pt)*vec2(asp,1.);o=vec4(texture(uS,v).rgb+col*exp(-dot(d,d)/r),1.);}`),
+ curl:prog(`uniform sampler2D uV;uniform vec2 tx;void main(){float L=texture(uV,v-vec2(tx.x,0.)).y,R=texture(uV,v+vec2(tx.x,0.)).y,T=texture(uV,v+vec2(0.,tx.y)).x,B=texture(uV,v-vec2(0.,tx.y)).x;o=vec4(.5*(R-L-T+B),0.,0.,1.);}`),
+ vort:prog(`uniform sampler2D uV,uC;uniform vec2 tx;uniform float dt,k;void main(){float L=texture(uC,v-vec2(tx.x,0.)).x,R=texture(uC,v+vec2(tx.x,0.)).x,T=texture(uC,v+vec2(0.,tx.y)).x,B=texture(uC,v-vec2(0.,tx.y)).x,C=texture(uC,v).x;vec2 f=.5*vec2(abs(T)-abs(B),abs(R)-abs(L));f/=length(f)+1e-4;f*=k*C;f.y*=-1.;o=vec4(texture(uV,v).xy+f*dt,0.,1.);}`),
+ div:prog(`uniform sampler2D uV;uniform vec2 tx;void main(){float L=texture(uV,v-vec2(tx.x,0.)).x,R=texture(uV,v+vec2(tx.x,0.)).x,T=texture(uV,v+vec2(0.,tx.y)).y,B=texture(uV,v-vec2(0.,tx.y)).y;o=vec4(.5*(R-L+T-B),0.,0.,1.);}`),
+ pres:prog(`uniform sampler2D uP,uD;uniform vec2 tx;void main(){float L=texture(uP,v-vec2(tx.x,0.)).x,R=texture(uP,v+vec2(tx.x,0.)).x,T=texture(uP,v+vec2(0.,tx.y)).x,B=texture(uP,v-vec2(0.,tx.y)).x;o=vec4((L+R+B+T-texture(uD,v).x)*.25,0.,0.,1.);}`),
+ grad:prog(`uniform sampler2D uP,uV;uniform vec2 tx;void main(){float L=texture(uP,v-vec2(tx.x,0.)).x,R=texture(uP,v+vec2(tx.x,0.)).x,T=texture(uP,v+vec2(0.,tx.y)).x,B=texture(uP,v-vec2(0.,tx.y)).x;o=vec4(texture(uV,v).xy-.5*vec2(R-L,T-B),0.,1.);}`),
+ show:prog(`uniform sampler2D uS;uniform vec2 res;float h(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}
+void main(){vec3 d=texture(uS,v).rgb;vec2 px=1./res;vec3 dx=texture(uS,v+vec2(px.x*2.,0.)).rgb-d,dy=texture(uS,v+vec2(0.,px.y*2.)).rgb-d;float edge=length(dx)+length(dy);
+ vec2 g=gl_FragCoord.xy;float fib=h(floor(g*.5))*.035+h(floor(g*.13))*.03;vec3 paper=vec3(.922,.894,.83)-fib;
+ vec3 col=paper*exp(-d*2.6);col-=edge*.35;col+=pow(max(0.,dx.x+dy.y),1.)*.25*step(1.2,d.r);o=vec4(col,1.);}`)};
+const buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
+function fbo(w,h){const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA16F,w,h,0,gl.RGBA,gl.HALF_FLOAT,null);const f=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,f);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,t,0);gl.clearColor(0,0,0,1);gl.clear(gl.COLOR_BUFFER_BIT);return{t,f,w,h};}
+const dbl=(w,h)=>{let a=fbo(w,h),b=fbo(w,h);return{get r(){return a},get w(){return b},swap(){[a,b]=[b,a];}};};
+let asp=1,vel,dye,prs,dvg,crl,SW,SH,DW,DH;
+function init(){const d=Math.min(devicePixelRatio||1,isMobile?1.5:1.5);cv.width=cv.clientWidth*d;cv.height=cv.clientHeight*d;asp=cv.width/cv.height;const s=isMobile?96:128,q=isMobile?448:640;
+ if(asp>1){SH=s;SW=Math.round(s*asp);DH=q;DW=Math.round(q*asp);}else{SW=s;SH=Math.round(s/asp);DW=q;DH=Math.round(q/asp);}
+ vel=dbl(SW,SH);dye=dbl(DW,DH);prs=dbl(SW,SH);dvg=fbo(SW,SH);crl=fbo(SW,SH);}
+init();let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{if(Math.abs(cv.clientWidth*Math.min(devicePixelRatio,1.5)-cv.width)>40){init();seed();}},250);});
+let unit;function use(p,tex){gl.useProgram(p.pr);unit=0;for(const k in tex){gl.activeTexture(gl.TEXTURE0+unit);gl.bindTexture(gl.TEXTURE_2D,tex[k]);gl.uniform1i(p.u[k],unit++);}return p.u;}
+function draw(t){gl.bindFramebuffer(gl.FRAMEBUFFER,t?t.f:null);gl.viewport(0,0,t?t.w:cv.width,t?t.h:cv.height);gl.drawArrays(gl.TRIANGLES,0,3);}
+const INK={black:[1,1,1],red:[.12,1,.95],blue:[1,.72,.2]};let ink='black';
+function splat(x,y,dx,dy,c,r=.0016,amt=1){let u=use(P.splat,{uS:vel.r.t});gl.uniform1f(u.asp,asp);gl.uniform2f(u.pt,x,y);gl.uniform3f(u.col,dx,dy,0);gl.uniform1f(u.r,r);draw(vel.w);vel.swap();
+ u=use(P.splat,{uS:dye.r.t});gl.uniform1f(u.asp,asp);gl.uniform2f(u.pt,x,y);gl.uniform3f(u.col,c[0]*amt,c[1]*amt,c[2]*amt);gl.uniform1f(u.r,r);draw(dye.w);dye.swap();}
+function burst(x,y,c,n=7){for(let i=0;i<n;i++){const a=Math.random()*6.283,s=.35+Math.random()*.6;splat(x,y,Math.cos(a)*s,Math.sin(a)*s,c,.0012+Math.random()*.003,.55);}}
+function seed(){burst(.3,.42,INK.black,9);burst(.72,.6,INK.black,8);burst(.58,.3,INK.red,5);}
+seed();
+function step(dt){const tx=[1/SW,1/SH];let u;
+ u=use(P.curl,{uV:vel.r.t});gl.uniform2fv(u.tx,tx);draw(crl);
+ u=use(P.vort,{uV:vel.r.t,uC:crl.t});gl.uniform2fv(u.tx,tx);gl.uniform1f(u.dt,dt);gl.uniform1f(u.k,.9);draw(vel.w);vel.swap();
+ u=use(P.div,{uV:vel.r.t});gl.uniform2fv(u.tx,tx);draw(dvg);
+ for(let i=0;i<(isMobile?14:22);i++){u=use(P.pres,{uP:prs.r.t,uD:dvg.t});gl.uniform2fv(u.tx,tx);draw(prs.w);prs.swap();}
+ u=use(P.grad,{uP:prs.r.t,uV:vel.r.t});gl.uniform2fv(u.tx,tx);draw(vel.w);vel.swap();
+ u=use(P.adv,{uV:vel.r.t,uS:vel.r.t});gl.uniform1f(u.dt,dt);gl.uniform1f(u.asp,asp);gl.uniform1f(u.diss,Math.exp(-dt*.35));draw(vel.w);vel.swap();
+ u=use(P.adv,{uV:vel.r.t,uS:dye.r.t});gl.uniform1f(u.dt,dt);gl.uniform1f(u.asp,asp);gl.uniform1f(u.diss,Math.exp(-dt*.09));draw(dye.w);dye.swap();
+ u=use(P.show,{uS:dye.r.t});gl.uniform2f(u.res,cv.width,cv.height);draw(null);}
+// input
+let px=null,py=null,lastIn=0;
+function move(cx,cy){const r=hero.getBoundingClientRect();if(cy<r.top||cy>r.bottom)return(px=null);const x=(cx-r.left)/r.width,y=1-(cy-r.top)/r.height;
+ if(px!==null){const dx=(x-px)*asp,dy=y-py,sp=Math.hypot(dx,dy);if(sp>.0008){const k=Math.min(1,sp*40);splat(x,y,dx*14,dy*14,INK[ink],.0011+k*.0012,.22+k*.5);lastIn=performance.now();}}px=x;py=y;}
+addEventListener('pointermove',e=>move(e.clientX,e.clientY),{passive:true});
+addEventListener('touchmove',e=>{const t=e.touches[0];move(t.clientX,t.clientY);},{passive:true});
+addEventListener('touchstart',()=>{px=null;},{passive:true});
+hero.addEventListener('pointerdown',e=>{if(e.target.closest('button,a'))return;const r=hero.getBoundingClientRect();burst((e.clientX-r.left)/r.width,1-(e.clientY-r.top)/r.height,INK[ink],8);lastIn=performance.now();});
+$$('#inks button').forEach(b=>b.addEventListener('click',()=>{ink=b.dataset.c;$$('#inks button').forEach(x=>x.classList.toggle('on',x===b));burst(.5,.5,INK[ink],10);}));
+let vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(cv);
+let last=performance.now(),ax=.5,ay=.5,nextDrop=1500,cyc=0;
+(function loop(now){requestAnimationFrame(loop);if(!vis||document.hidden){last=now;return;}const dt=Math.min(.033,(now-last)/1000);last=now;const t=now/1000;
+ if(now-lastIn>1600){const nx=.5+.36*Math.sin(t*.53)+.08*Math.sin(t*1.9),ny=.5+.3*Math.cos(t*.41)+.1*Math.sin(t*1.3);splat(nx,ny,(nx-ax)*asp*16,(ny-ay)*16,INK[cyc%4===3?'red':'black'],.0013,.3);ax=nx;ay=ny;
+  if((nextDrop-=dt*1000)<0){nextDrop=2200+Math.random()*2200;cyc++;burst(.15+Math.random()*.7,.2+Math.random()*.6,INK[cyc%3===0?'red':'black'],6);}}
+ step(dt);})(last);
+}
+</script>
+</body>
+</html>
