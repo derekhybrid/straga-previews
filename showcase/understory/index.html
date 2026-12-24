@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Understory — Landscape design & build</title>
+<meta name="description" content="Concept site: a landscape studio whose homepage is a living field that moves from dawn to midnight as you scroll.">
+<meta name="theme-color" content="#f3efe4">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../_lib/core.css">
+<style>
+:root{--bg:#f3efe4;--fg:#14281b;--mut:rgba(20,40,27,.66);--line:rgba(20,40,27,.16);--acc:#2f6b3c;--acc2:#b9c99a;--fd:"Fraunces",Georgia,serif;--fb:"DM Sans",system-ui,sans-serif;--fm:"DM Sans",system-ui,sans-serif}
+.d1,.d2,.d3{font-weight:300}
+em{font-style:italic;color:var(--acc)}
+.pre{background:#14281b;color:#f3efe4}.pre .pre-bar i{background:#b7e06a}.pre .pre-n{color:rgba(243,239,228,.6)}
+.hero{height:520vh;background:#14281b}
+.hero .stick{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;color:#fff}
+.sky,.stars{position:absolute;inset:0}
+.stars{background-image:radial-gradient(1.2px 1.2px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 28% 9%,#fff,transparent),radial-gradient(1.4px 1.4px at 44% 22%,#fff,transparent),radial-gradient(1px 1px at 61% 12%,#fff,transparent),radial-gradient(1.3px 1.3px at 77% 26%,#fff,transparent),radial-gradient(1px 1px at 90% 8%,#fff,transparent),radial-gradient(1px 1px at 8% 36%,#fff,transparent),radial-gradient(1.2px 1.2px at 35% 38%,#fff,transparent),radial-gradient(1px 1px at 55% 33%,#fff,transparent),radial-gradient(1.3px 1.3px at 84% 40%,#fff,transparent),radial-gradient(1px 1px at 69% 5%,#fff,transparent),radial-gradient(1px 1px at 20% 28%,#fff,transparent);opacity:0}
+.sun{position:absolute;left:0;top:0;width:16vmin;height:16vmin;border-radius:50%;background:#fff6d8;box-shadow:0 0 60px 30px rgba(255,240,190,.55),0 0 200px 120px rgba(255,210,140,.35);will-change:transform}
+.moon{position:absolute;right:14%;top:13%;width:9vmin;height:9vmin;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fffdf2,#cfd6e6);box-shadow:0 0 50px 10px rgba(200,215,255,.35);opacity:0}
+#field{position:absolute;inset:0;width:100%;height:100%}
+.phase{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 var(--pad) 14vh;opacity:0;pointer-events:none;text-shadow:0 2px 40px rgba(0,0,0,.35)}
+.phase h1,.phase h2{font-family:var(--fd);font-weight:300;font-size:clamp(46px,9.4vw,170px);line-height:.95;letter-spacing:-.03em}
+.phase em{color:inherit}
+.phase .eyebrow{color:#fff;margin-bottom:26px}
+.clock{position:absolute;left:var(--pad);bottom:32px;font:500 12px/1 var(--fm);letter-spacing:.22em;text-transform:uppercase;display:flex;gap:14px;align-items:center}
+.clock b{font-family:var(--fd);font-size:34px;font-weight:300;letter-spacing:0}
+.scrollcue{position:absolute;right:var(--pad);bottom:32px;font:500 12px/1 var(--fm);letter-spacing:.22em;text-transform:uppercase}
+.intro{background:var(--bg);border-radius:36px 36px 0 0;margin-top:-36px;position:relative;z-index:2}
+.rows{border-top:1px solid var(--line);margin-top:60px}
+.row{display:grid;grid-template-columns:70px 1fr auto;gap:20px;align-items:center;padding:clamp(22px,3vw,40px) 0;border-bottom:1px solid var(--line);position:relative;transition:padding .5s var(--ease),color .4s}
+.row .n{font:500 13px/1 var(--fm);letter-spacing:.14em;color:var(--mut)}
+.row h3{font-family:var(--fd);font-weight:300;font-size:clamp(34px,5.4vw,88px);line-height:1;letter-spacing:-.02em}
+.row p{max-width:22em;color:var(--mut);font-size:15px;text-align:right}
+.row .ph{display:none}
+@media(hover:hover){.row:hover{padding-left:28px;color:var(--acc)}}
+@media(max-width:820px){.row{grid-template-columns:36px 1fr}.row p{grid-column:2;text-align:left}.row .ph{display:block;grid-column:1/3;aspect-ratio:16/9;margin-top:6px}}
+.float{position:fixed;left:0;top:0;width:min(30vw,420px);aspect-ratio:4/5;border-radius:18px;overflow:hidden;pointer-events:none;z-index:40;opacity:0;transform:translate(-50%,-50%) scale(.6);transition:opacity .4s,scale .5s var(--ease);background:var(--acc2)}
+.float.on{opacity:1}
+.float img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s}
+.float img.on{opacity:1}
+.dark{background:#14281b;color:#f3efe4;--fg:#f3efe4;--mut:rgba(243,239,228,.66);--line:rgba(243,239,228,.16);--acc:#b7e06a}
+.dark em{color:#b7e06a}
+[data-hscroll]{padding-block:12vh;min-height:100vh;display:flex;flex-direction:column;justify-content:center}
+.hs-head{padding:0 var(--pad) 40px;display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.card{width:min(80vw,520px);flex:none}
+.card .ph{aspect-ratio:4/5}
+.card:nth-child(even) .ph{aspect-ratio:1;margin-top:12vh}
+.card h4{font-family:var(--fd);font-weight:300;font-size:30px;margin-top:16px}
+.card span{font-size:13px;color:var(--mut);letter-spacing:.08em;text-transform:uppercase}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:70px;border-top:1px solid var(--line)}
+.steps>div{padding:28px 22px 10px 0;border-right:1px solid var(--line);padding-left:22px}
+.steps>div:first-child{padding-left:0}.steps>div:last-child{border:0}
+.steps b{font:500 12px/1 var(--fm);letter-spacing:.2em;color:var(--acc)}
+.steps h4{font-family:var(--fd);font-weight:300;font-size:32px;margin:40px 0 10px}
+.steps p{font-size:15px;color:var(--mut)}
+@media(max-width:820px){.steps{grid-template-columns:1fr}.steps>div{border-right:0;border-bottom:1px solid var(--line);padding:24px 0}}
+.quote{font-family:var(--fd);font-weight:300;font-size:clamp(30px,4.4vw,70px);line-height:1.1;max-width:19em}
+.cta{text-align:center;padding-block:20vh}
+.mq{font-family:var(--fd);font-weight:300;font-style:italic;font-size:clamp(44px,8vw,130px);--dur:40s;padding-block:26px;border-block:1px solid var(--line)}
+.mq b{font-style:normal;font-weight:300;color:var(--acc);padding-inline:.25em}
+.foot{background:#14281b;color:#f3efe4;--mut:rgba(243,239,228,.6);--line:rgba(243,239,228,.16)}
+</style>
+</head>
+<body>
+<nav class="nav"><a class="logo" href="#top">Understory</a><div class="links"><a href="#services">Services</a><a href="#work">Gardens</a><a href="#process">Process</a><a class="keep" href="#contact">Book a walk-through</a></div></nav>
+<main id="top">
+<section class="hero" id="hero">
+  <div class="stick">
+    <div class="sky" id="sky"></div><div class="stars" id="stars"></div><div class="moon" id="moon"></div><div class="sun" id="sun"></div>
+    <canvas id="field"></canvas>
+    <div class="phase" data-p="0"><span class="eyebrow">Landscape design &amp; build · Cape May County</span><h1>Mornings worth<br><em>waking up for.</em></h1></div>
+    <div class="phase" data-p="1"><h2>Afternoons<br><em>that stretch.</em></h2></div>
+    <div class="phase" data-p="2"><h2>Golden hours,<br><em>on demand.</em></h2></div>
+    <div class="phase" data-p="3"><h2>And nights you<br><em>won't go inside.</em></h2></div>
+    <div class="clock"><b id="clk">5:40</b><span id="ampm">AM · Scroll through a day</span></div>
+    <div class="scrollcue">↓</div>
+  </div>
+</section>
+
+<section class="sec intro"><div class="wrap">
+  <span class="eyebrow" data-reveal>Understory Landscape Studio</span>
+  <h2 class="d2" data-split style="margin-top:22px;max-width:15em">We design yards for the <em>whole day</em> — not just the photo.</h2>
+  <div class="grid2" style="margin-top:60px">
+    <p class="lead" data-reveal>Planting that looks good in February. Stone that stays cool in August. Lighting that makes 9 PM the best hour you own. We're a small design-build crew that sweats every hour on the clock.</p>
+    <div class="stats" data-reveal style="grid-template-columns:1fr 1fr"><div><b data-count="260" data-suf="+">0</b><span>Gardens built</span></div><div><b data-count="11">0</b><span>Years rooted</span></div></div>
+  </div>
+  <div class="rows" id="services">
+    <a class="row" data-reveal data-img="1597201278257-3687be27d954"><span class="n">01</span><h3>Planting design</h3><p>Native, layered, four-season beds that get better every year.</p><figure class="ph" data-src="1597201278257-3687be27d954"></figure></a>
+    <a class="row" data-reveal data-img="1617850687395-620757feb1f3"><span class="n">02</span><h3>Stone &amp; hardscape</h3><p>Patios, paths, walls, and steps in bluestone, granite, and brick.</p><figure class="ph" data-src="1617850687395-620757feb1f3"></figure></a>
+    <a class="row" data-reveal data-img="1607674625516-e062be9b168e"><span class="n">03</span><h3>Night lighting</h3><p>Low-voltage lighting design that turns the yard on after dark.</p><figure class="ph" data-src="1607674625516-e062be9b168e"></figure></a>
+    <a class="row" data-reveal data-img="1696846912973-3233cc80bf86"><span class="n">04</span><h3>Outdoor rooms</h3><p>Kitchens, fire pits, pergolas — places to actually sit down.</p><figure class="ph" data-src="1696846912973-3233cc80bf86"></figure></a>
+    <a class="row" data-reveal data-img="1668120089662-42642838cfef"><span class="n">05</span><h3>Garden care</h3><p>Seasonal crews who know every plant by name, because they planted it.</p><figure class="ph" data-src="1668120089662-42642838cfef"></figure></a>
+  </div>
+</div></section>
+
+<section class="dark" id="work" data-hscroll>
+  <div class="hs-head"><h2 class="d2" data-split>Gardens we've <em>grown</em></h2><p class="mut" data-reveal>Drag your eyes sideways →</p></div>
+  <div class="track">
+    <div class="card"><figure class="ph" data-src="1784293449032-200db587788c" data-cursor="Open"></figure><h4>The Hartley garden</h4><span>Cape May · Cottage planting</span></div>
+    <div class="card"><figure class="ph" data-src="1686663048931-6df69f577a2f" data-cursor="Open"></figure><h4>Bayberry Lane</h4><span>Avalon · Coastal natives</span></div>
+    <div class="card"><figure class="ph" data-src="1773244398609-a4085e26b7c6" data-cursor="Open"></figure><h4>Rose walk</h4><span>Stone Harbor · Formal beds</span></div>
+    <div class="card"><figure class="ph" data-src="1705410355665-3a0fcb432a53" data-cursor="Open"></figure><h4>The night garden</h4><span>Ocean City · Lighting + spa</span></div>
+    <div class="card"><figure class="ph" data-src="1780303020973-52dd0b639715" data-cursor="Open"></figure><h4>Lantern path</h4><span>Linwood · Path lighting</span></div>
+    <div class="card"><figure class="ph" data-src="1595387426256-cc153122a6f1" data-cursor="Open"></figure><h4>Long border</h4><span>Northfield · Perennial drive</span></div>
+  </div>
+</section>
+
+<div class="mq"><span>Bluestone <b>✿</b> Switchgrass <b>✿</b> Bayberry <b>✿</b> Cedar <b>✿</b> Warm 2700K light <b>✿</b> Hydrangea <b>✿</b>&nbsp;</span></div>
+
+<section class="sec wrap" id="process">
+  <span class="eyebrow" data-reveal>How we work</span>
+  <h2 class="d2" data-split style="margin-top:22px">Slow design. <em>Fast install.</em></h2>
+  <div class="steps" data-stagger>
+    <div data-reveal><b>01 — Walk</b><h4>Listen first</h4><p>An hour in your yard with coffee, a tape measure, and a lot of questions.</p></div>
+    <div data-reveal><b>02 — Draw</b><h4>See it</h4><p>A full plan and night-lighting render. Revise until it feels like yours.</p></div>
+    <div data-reveal><b>03 — Build</b><h4>One crew</h4><p>Our own masons and planters. Most gardens install in two to four weeks.</p></div>
+    <div data-reveal><b>04 — Tend</b><h4>Keep it</h4><p>Optional seasonal care so year five looks better than day one.</p></div>
+  </div>
+</section>
+
+<section class="sec wrap">
+  <p class="quote" data-split>"We used to close the blinds at night. Now we eat dinner outside in October. <em>It changed how we live in our own house.</em>"</p>
+  <p class="mut" data-reveal style="margin-top:26px">— Dana &amp; Will K., Cape May Court House</p>
+</section>
+
+<section class="cta wrap" id="contact">
+  <span class="eyebrow" data-reveal>Now booking spring installs</span>
+  <h2 class="d1" data-split style="margin:26px 0 40px">Let's walk <em>your yard.</em></h2>
+  <a class="btn" href="tel:+16095550177" data-magnetic>(609) 555-0177 <span class="arr">→</span></a>
+</section>
+<footer class="foot">
+  <div class="cols"><div><h4>Studio</h4><p>18 Mechanic St<br>Cape May Court House, NJ</p></div><div><h4>Hours</h4><p>Mon–Fri · 7a–5p</p></div><div><h4>Say hi</h4><a href="#">hello@understory.example</a><a href="#">Instagram</a></div></div>
+  <div class="mega">Understory</div>
+  <div class="fine"><span>© 2026 Understory — a concept site, not a real business.</span><span>Design &amp; build: Straga Marketing</span></div>
+</footer>
+</main>
+<div class="float" id="float"></div>
+<script src="../_lib/gsap.min.js"></script><script src="../_lib/ScrollTrigger.min.js"></script><script src="../_lib/lenis.min.js"></script>
+<script type="module">
+import * as THREE from '../_lib/three.module.min.js';
+import {boot,pointer,idle,isMobile,isTouch,progress,clamp,lerp,smooth,$,$$} from '../_lib/core.js';
+boot({name:'Understory'});
+const cv=$('#field'),stick=cv.parentElement;
+const R=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:!isMobile,powerPreference:'high-performance'});
+R.setPixelRatio(Math.min(devicePixelRatio,isMobile?1.5:1.75));
+const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(48,1,.1,120);
+const U={uTime:{value:0},uPtr:{value:new THREE.Vector3(0,0,-3)},uPtrR:{value:2.6},uBase:{value:new THREE.Color()},uTip:{value:new THREE.Color()},uFog:{value:new THREE.Color()},uLight:{value:1}};
+// grass
+const COUNT=isMobile?55000:120000;
+const blade=new THREE.PlaneGeometry(.055,1,1,4);blade.translate(0,.5,0);
+const geo=new THREE.InstancedBufferGeometry();geo.index=blade.index;geo.setAttribute('position',blade.attributes.position);geo.setAttribute('uv',blade.attributes.uv);
+const off=new Float32Array(COUNT*3),rnd=new Float32Array(COUNT*4);
+for(let i=0;i<COUNT;i++){const d=Math.pow(Math.random(),1.7)*54,z=4.2-d,w=3.2+d*.8;off[i*3]=(Math.random()-.5)*2*w;off[i*3+1]=0;off[i*3+2]=z;rnd[i*4]=Math.random()*6.28;rnd[i*4+1]=Math.random();rnd[i*4+2]=Math.random()*6.28;rnd[i*4+3]=Math.random();}
+geo.setAttribute('aOff',new THREE.InstancedBufferAttribute(off,3));geo.setAttribute('aRnd',new THREE.InstancedBufferAttribute(rnd,4));geo.instanceCount=COUNT;
+const mat=new THREE.ShaderMaterial({uniforms:U,side:THREE.DoubleSide,vertexShader:`
+attribute vec3 aOff;attribute vec4 aRnd;uniform float uTime;uniform vec3 uPtr;uniform float uPtrR;varying float vY;varying float vR;varying float vD;varying float vW;
+void main(){vY=uv.y;vR=aRnd.w;vec3 p=position;p.x*=1.-uv.y*.86;float hh=.5+aRnd.y*.95;p.y*=hh;
+ float c=cos(aRnd.x),s=sin(aRnd.x);p=vec3(p.x*c,p.y,p.x*s);vec3 w=aOff;
+ float gust=sin(w.x*.22+w.z*.31+uTime*1.1);
+ float wind=gust*.55+sin(w.x*.9+uTime*2.3+aRnd.z)*.22+sin(uTime*.6+w.z*.12)*.35;vW=gust;
+ float b=uv.y*uv.y;vec2 push=w.xz-uPtr.xz;float d=length(push);float f=smoothstep(uPtrR,0.,d);f*=f;vec2 pd=push/max(d,.001);
+ p.x+=(wind*.26+pd.x*f*1.1)*b*hh;p.z+=(wind*.12+pd.y*f*1.1)*b*hh;p.y*=1.-f*.7*uv.y;p.y-=abs(wind)*.06*b;
+ vec4 mv=modelViewMatrix*vec4(p+w,1.);vD=-mv.z;gl_Position=projectionMatrix*mv;}`,
+fragmentShader:`uniform vec3 uBase;uniform vec3 uTip;uniform vec3 uFog;uniform float uLight;varying float vY;varying float vR;varying float vD;varying float vW;
+void main(){vec3 col=mix(uBase,uTip,pow(vY,1.3))*(.78+vR*.44);col+=uTip*smoothstep(.3,1.,vW)*vY*.22;col*=uLight;col=mix(col,uFog,smoothstep(6.,48.,vD)*.92);gl_FragColor=vec4(col,1.);}`});
+const grass=new THREE.Mesh(geo,mat);grass.frustumCulled=false;scene.add(grass);
+const ground=new THREE.Mesh(new THREE.PlaneGeometry(200,200),new THREE.ShaderMaterial({uniforms:U,vertexShader:`varying float vD;void main(){vec4 mv=modelViewMatrix*vec4(position,1.);vD=-mv.z;gl_Position=projectionMatrix*mv;}`,fragmentShader:`uniform vec3 uBase;uniform vec3 uFog;uniform float uLight;varying float vD;void main(){gl_FragColor=vec4(mix(uBase*.7*uLight,uFog,smoothstep(6.,48.,vD)*.92),1.);}`}));
+ground.rotation.x=-Math.PI/2;scene.add(ground);
+// fireflies
+const FN=isMobile?90:170,fp=new Float32Array(FN*3),fr=new Float32Array(FN);
+for(let i=0;i<FN;i++){fp[i*3]=(Math.random()-.5)*26;fp[i*3+1]=.4+Math.random()*2.6;fp[i*3+2]=3-Math.random()*26;fr[i]=Math.random()*100;}
+const fg=new THREE.BufferGeometry();fg.setAttribute('position',new THREE.BufferAttribute(fp,3));fg.setAttribute('aR',new THREE.BufferAttribute(fr,1));
+const fU={uTime:U.uTime,uNight:{value:0},uPx:{value:R.getPixelRatio()}};
+const flies=new THREE.Points(fg,new THREE.ShaderMaterial({uniforms:fU,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,vertexShader:`attribute float aR;uniform float uTime;uniform float uPx;varying float vA;void main(){vec3 p=position;p.x+=sin(uTime*.4+aR)*1.2;p.y+=sin(uTime*.7+aR*2.)*.5;p.z+=cos(uTime*.3+aR*1.3)*1.2;vA=.5+.5*sin(uTime*2.2+aR*7.);vec4 mv=modelViewMatrix*vec4(p,1.);gl_PointSize=uPx*(60.+40.*vA)/-mv.z;gl_Position=projectionMatrix*mv;}`,fragmentShader:`uniform float uNight;varying float vA;void main(){float d=length(gl_PointCoord-.5);float a=smoothstep(.5,0.,d);a=a*a*vA*uNight;gl_FragColor=vec4(vec3(1.,.92,.45)*a*1.6,a);}`}));
+flies.frustumCulled=false;scene.add(flies);
+// day cycle
+const K=[{top:'#27356a',hor:'#f7b99b',base:'#16301f',tip:'#9cc46c',light:.82},{top:'#3f9be6',hor:'#d6eefb',base:'#1c5a2a',tip:'#b9e368',light:1.12},{top:'#6b3f78',hor:'#ffb14a',base:'#3a3d14',tip:'#f4c24c',light:1.0},{top:'#04081a',hor:'#12234a',base:'#06160f',tip:'#3f7d63',light:.6}].map(k=>({...k,top:new THREE.Color(k.top),hor:new THREE.Color(k.hor),base:new THREE.Color(k.base),tip:new THREE.Color(k.tip)}));
+const cTop=new THREE.Color(),cHor=new THREE.Color();const sky=$('#sky'),sun=$('#sun'),moon=$('#moon'),stars=$('#stars'),clk=$('#clk'),ampm=$('#ampm'),phases=$$('.phase');
+let day=0;
+function setDay(p){day=p;const f=clamp(p,0,.9999)*3,i=Math.floor(f),t=f-i,a=K[i],b=K[i+1],e=t*t*(3-2*t);
+ cTop.lerpColors(a.top,b.top,e);cHor.lerpColors(a.hor,b.hor,e);U.uBase.value.lerpColors(a.base,b.base,e);U.uTip.value.lerpColors(a.tip,b.tip,e);U.uFog.value.copy(cHor).lerp(cTop,.25);U.uLight.value=lerp(a.light,b.light,e);
+ sky.style.background=`linear-gradient(#${cTop.getHexString()} 0%,#${cHor.getHexString()} 62%)`;
+ const night=smooth(.72,.95,p);fU.uNight.value=night;stars.style.opacity=night;moon.style.opacity=night;
+ const ang=Math.PI*(1.02-p*1.3),sx=50-Math.cos(ang)*46,sy=62-Math.sin(ang)*52;sun.style.transform=`translate(calc(${sx}vw - 8vmin),calc(${sy}vh - 8vmin))`;sun.style.opacity=1-smooth(.7,.8,p);
+ const mins=340+p*1010,h=Math.floor(mins/60)%24,m=Math.floor(mins%60);clk.textContent=`${((h+11)%12)+1}:${String(m).padStart(2,'0')}`;ampm.textContent=(h<12?'AM':'PM')+' · '+['Dawn','Midday','Golden hour','After dark'][Math.min(3,Math.round(p*3))];
+ phases.forEach((el,k)=>{const c=k/3,w=.2;const o=k===0?1-smooth(.08,.2,p):k===3?smooth(c-w,c-.06,p):smooth(c-w,c-.08,p)*(1-smooth(c+.06,c+w,p));el.style.opacity=o;el.style.transform=`translateY(${(1-o)*30*(p<c?1:-1)}px)`;});
+}
+setDay(0);progress('#hero',setDay);
+// pointer on ground
+const ray=new THREE.Raycaster(),plane=new THREE.Plane(new THREE.Vector3(0,1,0),0),hit=new THREE.Vector3(),tgt=new THREE.Vector3(0,0,-3),ndc=new THREE.Vector2();
+function size(){const w=stick.clientWidth,h=stick.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.fov=w<h?62:48;cam.updateProjectionMatrix();}
+addEventListener('resize',size);size();
+let vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(cv);
+R.setAnimationLoop(ms=>{if(!vis||document.hidden)return;const t=ms/1000;U.uTime.value=t;
+ cam.position.set((pointer.nx-.5)*.8,1.5-day*.2+(.5-pointer.ny)*.15,6.4-day*.9);cam.lookAt(0,1.25,-12);
+ if(idle(2000)){tgt.set(Math.sin(t*.55)*3.4,0,cam.position.z-6.5+Math.cos(t*.4)*2.6);}
+ else{ndc.set(pointer.nx*2-1,-(pointer.ny*2-1));ray.setFromCamera(ndc,cam);if(ray.ray.intersectPlane(plane,hit)&&hit.distanceTo(cam.position)<40)tgt.copy(hit);}
+ U.uPtr.value.lerp(tgt,.12);R.render(scene,cam);});
+// hover image list
+if(!isTouch){const fl=$('#float'),imgs={};let fx=0,fy=0,on=false;
+ $$('.row[data-img]').forEach(r=>{const id=r.dataset.img,im=new Image();im.src=`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=900&q=72`;fl.append(im);imgs[id]=im;
+  r.addEventListener('pointerenter',()=>{Object.values(imgs).forEach(x=>x.classList.remove('on'));im.classList.add('on');fl.classList.add('on');fl.style.scale=1;});
+  r.addEventListener('pointerleave',()=>{fl.classList.remove('on');fl.style.scale=.6;});});
+ gsap.ticker.add(()=>{fx=lerp(fx,pointer.x,.12);fy=lerp(fy,pointer.y,.12);fl.style.transform=`translate(${fx-fl.offsetWidth/2+160}px,${fy-fl.offsetHeight/2}px) rotate(${(pointer.x-fx)*.03}deg)`;});}
+</script>
+</body>
+</html>
