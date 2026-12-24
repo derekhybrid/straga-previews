@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Northwind Heating &amp; Air — Comfort, dialed in</title>
+<meta name="description" content="Concept site: an HVAC company whose homepage is a frosted window you can wipe clear — then thaw with a thermostat.">
+<meta name="theme-color" content="#0b1622">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../_lib/core.css">
+<style>
+:root{--w:0;--bg:#f4f1ec;--fg:#101820;--mut:rgba(16,24,32,.62);--line:rgba(16,24,32,.14);--acc:#e8622c;--acc2:#cfe3f2;--fd:"Syne",system-ui,sans-serif;--fb:"Inter",system-ui,sans-serif;--fm:"Inter",system-ui,sans-serif}
+.d1,.d2,.d3{font-weight:800;letter-spacing:-.04em}
+em{font-style:normal;color:var(--acc)}
+.pre{background:#0b1622;color:#eaf4fb}.pre .pre-bar i{background:#8fd0ff}
+.glass{color:#fff}
+.hero{height:100vh;height:100svh;min-height:620px;position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 var(--pad);touch-action:pan-y}
+.hero h1{font-family:var(--fd);font-weight:800;font-size:clamp(48px,13.6vw,240px);line-height:.86;letter-spacing:-.05em;text-shadow:0 4px 50px rgba(0,20,50,.35)}
+.hero .tag{font:600 clamp(11px,1.1vw,14px)/1.6 var(--fm);letter-spacing:.26em;text-transform:uppercase;margin-top:28px;text-shadow:0 1px 14px rgba(0,20,50,.6)}
+.hero .out{position:absolute;left:var(--pad);bottom:30px;text-align:left;font:600 11px/1.5 var(--fm);letter-spacing:.22em;text-transform:uppercase;text-shadow:0 1px 14px rgba(0,20,50,.6)}
+.hero .out b{display:block;font:800 44px/1 var(--fd);letter-spacing:-.03em}
+.hero .wipe{position:absolute;right:var(--pad);bottom:30px;text-align:right;font:600 11px/1.5 var(--fm);letter-spacing:.22em;text-transform:uppercase;text-shadow:0 1px 14px rgba(0,20,50,.6)}
+.thermo{height:420vh;position:relative}
+.thermo .stick{position:sticky;top:0;height:100vh;height:100svh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4vw;padding:0 var(--pad);overflow:hidden}
+.dial{position:relative;width:min(74vmin,620px);aspect-ratio:1;justify-self:center;border-radius:50%;background:radial-gradient(circle at 35% 30%,#2a3038,#0d1116 70%);box-shadow:0 40px 120px rgba(0,0,0,.55),inset 0 2px 2px rgba(255,255,255,.25),inset 0 -10px 40px rgba(0,0,0,.6)}
+.dial svg{position:absolute;inset:0;width:100%;height:100%}
+.dial .face{position:absolute;inset:13%;border-radius:50%;background:radial-gradient(circle at 50% 35%,#1b2129,#07090c);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:inset 0 0 60px rgba(0,0,0,.8)}
+.dial .num{font:800 clamp(80px,22vmin,210px)/.9 var(--fd);letter-spacing:-.06em;color:#fff}
+.dial .num sup{font-size:.34em;vertical-align:top;position:relative;top:.3em;letter-spacing:0}
+.dial .mode{font:600 12px/1 var(--fm);letter-spacing:.3em;text-transform:uppercase;margin-top:10px;color:rgb(calc(143 + 89*var(--w)),calc(208 - 110*var(--w)),calc(255 - 211*var(--w)))}
+.dial .glow{position:absolute;inset:-6%;border-radius:50%;background:radial-gradient(circle,rgba(232,98,44,.55),transparent 62%);opacity:var(--w);filter:blur(30px);z-index:-1}
+.tcopy h2{font-family:var(--fd);font-weight:800;font-size:clamp(38px,5.8vw,104px);line-height:.92;letter-spacing:-.04em;text-shadow:0 2px 40px rgba(0,20,50,.5)}
+.tcopy .lines{position:relative;font-size:clamp(38px,5.8vw,104px);min-height:1.9em}
+.tcopy .ln{position:absolute;left:0;top:0;opacity:0;transition:opacity .5s,transform .6s var(--ease);transform:translateY(24px)}
+.tcopy .ln.on{opacity:1;transform:none}
+.tcopy p{max-width:26em;margin-top:26px;font-size:17px;text-shadow:0 1px 20px rgba(0,20,50,.7)}
+@media(max-width:820px){.thermo .stick{grid-template-columns:1fr;grid-template-rows:auto auto;align-content:center;gap:34px;text-align:center}.tcopy .ln{left:0;right:0}.tcopy p{margin-inline:auto;font-size:15px}.dial{width:min(78vw,46vh)}}
+.solid{background:var(--bg);color:var(--fg);position:relative;z-index:2}
+.first{border-radius:36px 36px 0 0}
+.svcs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:60px}
+.svc{border-radius:22px;padding:30px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between;background:#fff;border:1px solid var(--line);position:relative;overflow:hidden;transition:color .4s}
+.svc::before{content:"";position:absolute;inset:0;background:linear-gradient(140deg,var(--c1),var(--c2));opacity:0;transition:opacity .5s}
+.svc>*{position:relative}
+.svc:hover{color:#fff}.svc:hover::before{opacity:1}.svc:hover p{color:rgba(255,255,255,.85)}
+.svc .ic{font:800 54px/1 var(--fd)}
+.svc h3{font:700 28px/1.05 var(--fd);letter-spacing:-.02em}
+.svc p{color:var(--mut);font-size:15px;margin-top:10px;transition:color .4s}
+.svc.hot{--c1:#ff8a3c;--c2:#d7391b}.svc.cold{--c1:#57b6ff;--c2:#1d5fd0}.svc.air{--c1:#58d3b0;--c2:#1c8b7b}
+@media(max-width:820px){.svcs{grid-template-columns:1fr}.svc{min-height:210px}}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:60px}
+.split .ph{aspect-ratio:4/5;border-radius:22px}
+.split .ph:nth-child(2){margin-top:90px}
+@media(max-width:820px){.split .ph:nth-child(2){margin-top:40px}}
+.plan{background:#0b1622;color:#eaf4fb;border-radius:28px;padding:clamp(30px,5vw,80px);display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:center;--mut:rgba(234,244,251,.65)}
+.plan .price{font:800 clamp(70px,11vw,170px)/.9 var(--fd);letter-spacing:-.05em}
+.plan .price small{font:500 16px var(--fb);letter-spacing:0;color:var(--mut)}
+.plan ul{list-style:none;display:grid;gap:12px;margin-top:26px}
+.plan li{padding-left:28px;position:relative}.plan li::before{content:"✓";position:absolute;left:0;color:#8fd0ff;font-weight:700}
+@media(max-width:820px){.plan{grid-template-columns:1fr}}
+.mq{font-family:var(--fd);font-weight:800;font-size:clamp(44px,8vw,130px);letter-spacing:-.04em;--dur:30s;padding-block:20px;border-block:1px solid var(--line)}
+.mq b{color:var(--acc);padding-inline:.3em}
+.cta{text-align:center;padding-block:18vh}
+.foot{background:#0b1622;color:#eaf4fb;--mut:rgba(234,244,251,.6);--line:rgba(234,244,251,.16);position:relative;z-index:2}
+.foot .mega{font-weight:800;letter-spacing:-.05em;font-size:clamp(44px,16vw,330px)}
+@media(max-width:820px){.hero .wipe{bottom:auto;top:74px;left:0;right:0;text-align:center}.hero .wipe br{display:none}}
+</style>
+</head>
+<body>
+<canvas class="fixed-fx" id="frost"></canvas>
+<nav class="nav"><a class="logo" href="#top">Northwind</a><div class="links"><a href="#services">Services</a><a href="#plan">Comfort plan</a><a class="keep" href="#contact">(609) 555-0162</a></div></nav>
+<main id="top">
+<div class="glass">
+<section class="hero" id="hero">
+  <h1>North<br>wind</h1>
+  <p class="tag">Heating &amp; Air · Gloucester County · Since 1987</p>
+  <div class="out"><b>19°F</b>Outside right now</div>
+  <div class="wipe">Wipe the glass ↗<br>then scroll to warm up</div>
+</section>
+<section class="thermo" id="thermo">
+  <div class="stick">
+    <div class="dial"><div class="glow"></div>
+      <svg viewBox="0 0 400 400" id="ticks"></svg>
+      <div class="face"><div class="num"><span id="deg">58</span><sup>°</sup></div><div class="mode" id="mode">Heating to 72°</div></div>
+    </div>
+    <div class="tcopy"><div class="lines"><h2 class="ln on">It's cold<br>in here.</h2><h2 class="ln">Hang on.<br>Furnace is lit.</h2><h2 class="ln">Feel that?</h2><h2 class="ln">Seventy-two.<br><em>Perfect.</em></h2></div>
+    <p>Keep scrolling. We'll have the whole house warm before you reach the bottom of the page. (In real life it takes us about an hour.)</p></div>
+  </div>
+</section>
+</div>
+
+<section class="sec solid first" id="services"><div class="wrap">
+  <span class="eyebrow" data-reveal>What we do</span>
+  <h2 class="d2" data-split style="margin-top:22px;max-width:12em">Hot when it's cold. <em>Cold when it's hot.</em></h2>
+  <div class="svcs" data-stagger>
+    <div class="svc hot" data-reveal data-tilt><div class="ic">◐</div><div><h3>Heating</h3><p>Furnaces, boilers, heat pumps. Repair today, replace tomorrow.</p></div></div>
+    <div class="svc cold" data-reveal data-tilt><div class="ic">❄</div><div><h3>Cooling</h3><p>Central air, ductless mini-splits, and tune-ups before July hits.</p></div></div>
+    <div class="svc air" data-reveal data-tilt><div class="ic">≋</div><div><h3>Air quality</h3><p>Filtration, humidity control, duct cleaning. Breathe like you mean it.</p></div></div>
+  </div>
+  <div class="stats" style="margin-top:80px" data-reveal>
+    <div><b data-count="39">0</b><span>Winters served</span></div>
+    <div><b data-count="60" data-suf=" min">0</b><span>Emergency arrival</span></div>
+    <div><b data-count="21000" data-suf="+">0</b><span>Homes kept comfy</span></div>
+    <div><b data-count="10" data-suf=" yr">0</b><span>Parts &amp; labor warranty</span></div>
+  </div>
+</div></section>
+
+<div class="mq solid"><span>No heat? <b>●</b> No cool? <b>●</b> No problem <b>●</b> Same-day service <b>●</b>&nbsp;</span></div>
+
+<section class="sec solid"><div class="wrap">
+  <div class="grid2"><h2 class="d2" data-split>The feeling of <em>coming home.</em></h2><p class="lead" data-reveal>We don't sell boxes. We sell the moment you walk in from the driveway and the house is exactly right.</p></div>
+  <div class="split"><figure class="ph" data-clip data-src="1761319914911-71b059a655d8"><figcaption>Warm · 72°</figcaption></figure><figure class="ph" data-clip data-src="1583847268964-b28dc8f51f92"><figcaption>Quiet · 19 dB</figcaption></figure></div>
+</div></section>
+
+<section class="sec solid" id="plan"><div class="wrap">
+  <div class="plan" data-reveal>
+    <div><span class="eyebrow" style="color:#8fd0ff">The Comfort Plan</span><h2 class="d3" style="margin-top:18px;font-weight:800;font-family:var(--fd);font-size:clamp(30px,4vw,60px);line-height:1">Never think about your HVAC again.</h2>
+      <ul><li>Two precision tune-ups a year</li><li>Front-of-line emergency service</li><li>15% off every repair</li><li>No overtime charges. Ever.</li></ul></div>
+    <div style="text-align:right"><div class="price">$<span data-count="19">0</span><small> /mo</small></div><a class="btn" href="#contact" data-magnetic style="margin-top:26px;background:#8fd0ff;border-color:#8fd0ff;color:#0b1622">Join the plan <span class="arr">→</span></a></div>
+  </div>
+</div></section>
+
+<section class="cta solid" id="contact"><div class="wrap">
+  <span class="eyebrow" data-reveal>Techs on the road right now</span>
+  <h2 class="d1" data-split style="margin:26px 0 40px">Get <em>comfortable.</em></h2>
+  <a class="btn" href="tel:+16095550162" data-magnetic>(609) 555-0162 <span class="arr">→</span></a>
+</div></section>
+<footer class="foot">
+  <div class="cols"><div><h4>Shop</h4><p>770 Delsea Dr<br>Glassboro, NJ 08028</p></div><div><h4>Hours</h4><p>Office 7a–7p · Emergency 24/7</p></div><div><h4>Contact</h4><a href="#">service@northwind.example</a><a href="#">Facebook</a></div></div>
+  <div class="mega">Northwind</div>
+  <div class="fine"><span>© 2026 Northwind Heating &amp; Air — a concept site, not a real business.</span><span>Design &amp; build: Straga Marketing</span></div>
+</footer>
+</main>
+<script src="../_lib/gsap.min.js"></script><script src="../_lib/ScrollTrigger.min.js"></script><script src="../_lib/lenis.min.js"></script>
+<script type="module">
+import {boot,shaderCanvas,pointer,idle,isMobile,progress,clamp,lerp,smooth,$,$$} from '../_lib/core.js';
+boot({name:'Northwind'});
+// melt map
+const M=document.createElement('canvas');M.width=M.height=192;const mx=M.getContext('2d');mx.fillStyle='#000';mx.fillRect(0,0,192,192);
+function wipe(nx,ny,r=17){const g=mx.createRadialGradient(nx*192,ny*192,0,nx*192,ny*192,r);g.addColorStop(0,'rgba(255,255,255,.55)');g.addColorStop(1,'rgba(255,255,255,0)');mx.fillStyle=g;mx.beginPath();mx.arc(nx*192,ny*192,r,0,7);mx.fill();}
+const frag=`uniform sampler2D u_melt;uniform float u_warm;
+float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+float fbm(vec2 p){float a=.5,s=0.;for(int i=0;i<5;i++){s+=a*n(p);p=p*2.03+vec2(3.1,1.7);a*=.5;}return s;}
+vec3 scene(vec2 uv,float asp,float blur){vec2 p=uv;p.x*=asp;
+ vec3 cold=mix(vec3(.03,.07,.13),vec3(.10,.19,.30),uv.y);vec3 warm=mix(vec3(.30,.11,.04),vec3(.08,.03,.02),uv.y);vec3 c=mix(cold,warm,u_warm);
+ for(int i=0;i<16;i++){float fi=float(i);vec2 q=vec2(h(vec2(fi,1.3))*asp,h(vec2(fi,7.7))*.9+.05);q+=.03*vec2(sin(u_time*.3+fi),cos(u_time*.24+fi*1.7));float r=.035+.09*h(vec2(fi,3.1));float d=length(p-q);
+  float b=smoothstep(r*(1.+blur*1.6),r*(1.-.35-blur*.6),d);vec3 lc=mix(mix(vec3(.55,.75,1.),vec3(1.,.9,.7),h(vec2(fi,9.))),mix(vec3(1.,.62,.22),vec3(1.,.36,.12),h(vec2(fi,5.))),.25+.75*u_warm);c+=lc*b*(.16+.2*h(vec2(fi,2.)))*(1.-blur*.55)*(.75+.25*sin(u_time*.8+fi*2.));}
+ return c;}
+void main(){vec2 uv=gl_FragCoord.xy/u_res;float asp=u_res.x/u_res.y;vec2 p=vec2(uv.x*asp,uv.y);
+ float melt=texture2D(u_melt,uv).r;
+ float cr=fbm(p*5.)+.35*fbm(p*17.+3.);float rid=abs(fbm(p*9.+7.)-.5)*2.;float edge=length((uv-.5)*vec2(.9,1.))*.55;
+ float lvl=cr*.75+edge+.1-melt*1.1-u_warm*1.05;float frost=smoothstep(.36,.62,lvl);
+ // refraction through thin frost and droplets
+ vec2 dv=vec2(fbm(p*30.),fbm(p*30.+9.))-.5;vec3 sc=scene(uv+dv*.02*frost,asp,frost);
+ float spark=pow(n(p*210.),14.)*1.4+pow(1.-rid,7.)*.5;vec3 ice=mix(vec3(.62,.76,.88),vec3(.93,.97,1.),cr)+spark*.5;
+ vec3 col=mix(sc,mix(sc,ice,.78),frost);
+ // wet edge + drops where it melted
+ float rim=smoothstep(.2,.36,lvl)*(1.-frost);col+=rim*.10;
+ float wet=clamp(melt+u_warm,0.,1.)*(1.-frost);vec2 g=p*vec2(26.,9.);g.y+=u_time*.12*h(vec2(floor(g.x),2.));vec2 id=floor(g),f=fract(g)-.5;float dr=h(id);float dd=smoothstep(.22*dr,.0,length(f*vec2(1.,.45)))*step(.9,dr);col+=dd*wet*.13;
+ col*=1.-.35*dot(uv-.5,uv-.5)*2.;col+=(h(gl_FragCoord.xy+u_time)-.5)*.025;gl_FragColor=vec4(col,1.);}`;
+let warm=0,lx=0,ly=0,tick=0;
+const fx=shaderCanvas($('#frost'),frag,{maxDpr:isMobile?1.25:1.5,uniforms:{u_warm:0},onFrame(t,api){
+ tick++;if(tick%3===0){mx.fillStyle='rgba(0,0,0,.012)';mx.fillRect(0,0,192,192);}
+ if(idle(1800)){const a=t*.7;wipe(.5+.34*Math.sin(a)+.06*Math.sin(a*3.1),.5+.3*Math.sin(a*1.3+1.),15);}
+ else if(Math.abs(pointer.nx-lx)+Math.abs(pointer.ny-ly)>.001){const n=Math.ceil(Math.hypot(pointer.nx-lx,pointer.ny-ly)*30);for(let i=1;i<=n;i++)wipe(lerp(lx,pointer.nx,i/n),lerp(ly,pointer.ny,i/n));}
+ lx=pointer.nx;ly=pointer.ny;api.tex('u_melt',M);api.u.u_warm=warm;}});
+// dial
+const tk=$('#ticks');let s='';for(let i=0;i<=56;i++){const a=(-225+i*270/56)*Math.PI/180,r1=i%4?178:170,r2=188;s+=`<line data-i="${i}" x1="${200+Math.cos(a)*r1}" y1="${200+Math.sin(a)*r1}" x2="${200+Math.cos(a)*r2}" y2="${200+Math.sin(a)*r2}" stroke="#3a4350" stroke-width="${i%4?2:3.5}" stroke-linecap="round"/>`;}
+tk.innerHTML=s+'<circle id="knob" r="9" fill="#fff"/>';const lines=$$('line',tk),knob=$('#knob'),deg=$('#deg'),mode=$('#mode'),lns=$$('.tcopy .ln'),root=document.documentElement,meta=$('meta[name=theme-color]');
+function set(p){const w=smooth(.06,.86,p);warm=w;root.style.setProperty('--w',w.toFixed(3));const t=58+w*14;deg.textContent=Math.round(t);mode.textContent=w>.97?'Holding at 72°':'Heating to 72°';
+ const on=Math.round(w*56);lines.forEach((l,i)=>l.setAttribute('stroke',i<=on?`rgb(${Math.round(lerp(143,255,i/56))},${Math.round(lerp(208,110,i/56))},${Math.round(lerp(255,50,i/56))})`:'#3a4350'));
+ const a=(-225+w*270)*Math.PI/180;knob.setAttribute('cx',200+Math.cos(a)*150);knob.setAttribute('cy',200+Math.sin(a)*150);
+ const k=w<.12?0:w<.5?1:w<.93?2:3;lns.forEach((l,i)=>l.classList.toggle('on',i===k));meta.content=w>.5?'#3a1608':'#0b1622';}
+set(0);progress('#thermo',set,{start:'top top',end:'bottom bottom'});
+</script>
+</body>
+</html>
